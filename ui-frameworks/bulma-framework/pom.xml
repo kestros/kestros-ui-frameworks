@@ -31,7 +31,7 @@
 
   <groupId>io.kestros.cms</groupId>
   <artifactId>kestros-bulma-framework</artifactId>
-  <version>0.0.1-SNAPSHOT</version>
+  <version>0.0.1</version>
 
   <name>Kestros Bulma Framework</name>
   <description></description>
