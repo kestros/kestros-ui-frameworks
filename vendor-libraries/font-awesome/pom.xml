@@ -13,7 +13,7 @@
 
     <groupId>io.kestros.vendor-libraries</groupId>
     <artifactId>kestros-font-awesome</artifactId>
-    <version>0.0.2-SNAPSHOT</version>
+    <version>0.0.2</version>
     <name>Kestros Font Awesome</name>
     <packaging>bundle</packaging>
 
