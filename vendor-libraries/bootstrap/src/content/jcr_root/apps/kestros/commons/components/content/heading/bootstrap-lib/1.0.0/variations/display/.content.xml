@@ -2,9 +2,9 @@
 <jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
           xmlns:kes="http://kestros.io/kes/1.0"
           jcr:primaryType="kes:ComponentVariationGroup"
-          jcr:title="Display size"
+          jcr:title="Text"
           jcr:description=""
-          mutuallyExclusive="{Boolean}true">
+          mutuallyExclusive="{Boolean}false">
     <display-1 jcr:primaryType="kes:ComponentVariation"
                jcr:title="Largest display heading"
                jcr:description="Oversized hero heading (5rem)."
@@ -29,4 +29,16 @@
                jcr:title="Smallest display heading"
                jcr:description="Oversized hero heading (2.5rem)."
                inline="true"/>
+    <text-lowercase jcr:primaryType="kes:ComponentVariation"
+                    jcr:title="All lowercase"
+                    jcr:description="Shows every letter in lowercase."
+                    inline="true"/>
+    <text-uppercase jcr:primaryType="kes:ComponentVariation"
+                    jcr:title="All capitals"
+                    jcr:description="Shows every letter as a capital."
+                    inline="true"/>
+    <text-capitalize jcr:primaryType="kes:ComponentVariation"
+                     jcr:title="Capitalize each word"
+                     jcr:description="Starts every word with a capital letter."
+                     inline="true"/>
 </jcr:root>

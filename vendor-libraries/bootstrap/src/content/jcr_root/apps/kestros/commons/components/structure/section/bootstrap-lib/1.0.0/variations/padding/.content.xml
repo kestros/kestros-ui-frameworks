@@ -2,7 +2,7 @@
 <jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
           xmlns:kes="http://kestros.io/kes/1.0"
           jcr:primaryType="kes:ComponentVariationGroup"
-          jcr:title="Inner spacing"
+          jcr:title="Margins and padding"
           jcr:description=""
           mutuallyExclusive="{Boolean}true">
     <p-0 jcr:primaryType="kes:ComponentVariation"
