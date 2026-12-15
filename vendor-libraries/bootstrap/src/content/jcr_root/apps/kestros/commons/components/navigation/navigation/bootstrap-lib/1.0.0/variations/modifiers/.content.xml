@@ -21,4 +21,16 @@
                    jcr:title="Equal widths"
                    jcr:description="Items fill the bar and are all the same width."
                    inline="true"/>
+    <justify-content-center jcr:primaryType="kes:ComponentVariation"
+                            jcr:title="Centered"
+                            jcr:description="Centers the links."
+                            inline="true"/>
+    <justify-content-end jcr:primaryType="kes:ComponentVariation"
+                         jcr:title="Right"
+                         jcr:description="Lines the links up on the right."
+                         inline="true"/>
+    <justify-content-between jcr:primaryType="kes:ComponentVariation"
+                             jcr:title="Spread out"
+                             jcr:description="Spreads the links evenly across the width."
+                             inline="true"/>
 </jcr:root>

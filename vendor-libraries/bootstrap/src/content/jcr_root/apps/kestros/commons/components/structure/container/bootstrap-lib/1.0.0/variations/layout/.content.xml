@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Layout"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}false">
+    <h-100 jcr:primaryType="kes:ComponentVariation"
+           jcr:title="Full height"
+           jcr:description="Fills the height of what it sits in."
+           inline="true"/>
+    <min-vh-100 jcr:primaryType="kes:ComponentVariation"
+                jcr:title="At least screen height"
+                jcr:description="Never shorter than the browser window."
+                inline="true"/>
+    <d-flex jcr:primaryType="kes:ComponentVariation"
+            jcr:title="Flexible row"
+            jcr:description="Lays the contents out side by side."
+            inline="true"/>
+    <flex-column jcr:primaryType="kes:ComponentVariation"
+                 jcr:title="Flexible column"
+                 jcr:description="With Flexible row: stacks the contents and lets them stretch."
+                 inline="true"/>
+    <align-items-center jcr:primaryType="kes:ComponentVariation"
+                        jcr:title="Center vertically"
+                        jcr:description="Centers the contents top to bottom."
+                        inline="true"/>
+    <justify-content-center jcr:primaryType="kes:ComponentVariation"
+                            jcr:title="Center horizontally"
+                            jcr:description="Centers the contents left to right."
+                            inline="true"/>
+    <mx-auto jcr:primaryType="kes:ComponentVariation"
+             jcr:title="Centered box"
+             jcr:description="Centers the box itself in the space it has."
+             inline="true"/>
+</jcr:root>

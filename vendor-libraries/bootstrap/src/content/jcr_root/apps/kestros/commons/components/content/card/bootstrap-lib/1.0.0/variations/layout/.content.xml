@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Layout"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}false">
+    <h-100 jcr:primaryType="kes:ComponentVariation"
+           jcr:title="Full height"
+           jcr:description="Stretches the card to the height of its row."
+           inline="true"/>
+    <text-center jcr:primaryType="kes:ComponentVariation"
+                 jcr:title="Centered text"
+                 jcr:description="Centers everything in the card."
+                 inline="true"/>
+    <mb-4 jcr:primaryType="kes:ComponentVariation"
+          jcr:title="Large space below"
+          jcr:description="Adds 1.5rem below the card."
+          inline="true"/>
+</jcr:root>

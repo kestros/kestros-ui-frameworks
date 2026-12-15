@@ -4,7 +4,7 @@
           jcr:primaryType="kes:ComponentVariationGroup"
           jcr:title="Image look"
           jcr:description=""
-          mutuallyExclusive="{Boolean}true">
+          mutuallyExclusive="{Boolean}false">
     <rounded jcr:primaryType="kes:ComponentVariation"
              jcr:title="Rounded corners"
              jcr:description="Softens the corners of the image."
@@ -17,4 +17,8 @@
                    jcr:title="Framed thumbnail"
                    jcr:description="Adds a thin border and rounded frame."
                    inline="true"/>
+    <object-fit-cover jcr:primaryType="kes:ComponentVariation"
+                      jcr:title="Crop to fill"
+                      jcr:description="Crops the picture to fill its box without stretching."
+                      inline="true"/>
 </jcr:root>
