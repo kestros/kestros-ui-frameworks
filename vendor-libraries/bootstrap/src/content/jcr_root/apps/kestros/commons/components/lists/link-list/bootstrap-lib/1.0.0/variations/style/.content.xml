@@ -9,4 +9,12 @@
                            jcr:title="Side by side"
                            jcr:description="Lays the items out in a row."
                            inline="true"/>
+    <list-unstyled jcr:primaryType="kes:ComponentVariation"
+                   jcr:title="No bullets"
+                   jcr:description="Removes bullets and the left indent."
+                   inline="true"/>
+    <list-group-numbered jcr:primaryType="kes:ComponentVariation"
+                         jcr:title="Numbered"
+                         jcr:description="Numbers each item in order."
+                         inline="true"/>
 </jcr:root>
