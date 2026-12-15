@@ -4,7 +4,7 @@
           jcr:primaryType="kes:ComponentVariationGroup"
           jcr:title="Margins and padding"
           jcr:description=""
-          mutuallyExclusive="{Boolean}true">
+          mutuallyExclusive="{Boolean}false">
     <p-0 jcr:primaryType="kes:ComponentVariation"
          jcr:title="No inner spacing"
          jcr:description="Removes the space inside, around the content."
@@ -48,5 +48,21 @@
     <py-5 jcr:primaryType="kes:ComponentVariation"
           jcr:title="Extra large inner spacing, top and bottom"
           jcr:description="Adds 3rem inside, above and below the content."
+          inline="true"/>
+    <mb-4 jcr:primaryType="kes:ComponentVariation"
+          jcr:title="Large space below"
+          jcr:description="Adds 1.5rem below."
+          inline="true"/>
+    <mb-5 jcr:primaryType="kes:ComponentVariation"
+          jcr:title="Extra large space below"
+          jcr:description="Adds 3rem below."
+          inline="true"/>
+    <my-4 jcr:primaryType="kes:ComponentVariation"
+          jcr:title="Large space above and below"
+          jcr:description="Adds 1.5rem above and below."
+          inline="true"/>
+    <my-5 jcr:primaryType="kes:ComponentVariation"
+          jcr:title="Extra large space above and below"
+          jcr:description="Adds 3rem above and below."
           inline="true"/>
 </jcr:root>

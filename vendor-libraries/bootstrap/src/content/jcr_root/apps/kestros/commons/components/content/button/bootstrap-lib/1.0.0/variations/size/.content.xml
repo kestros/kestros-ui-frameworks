@@ -4,7 +4,7 @@
           jcr:primaryType="kes:ComponentVariationGroup"
           jcr:title="Button look"
           jcr:description=""
-          mutuallyExclusive="{Boolean}true">
+          mutuallyExclusive="{Boolean}false">
     <btn-sm jcr:primaryType="kes:ComponentVariation"
             jcr:title="Small"
             jcr:description="A smaller, tighter button."
@@ -13,4 +13,16 @@
             jcr:title="Large"
             jcr:description="A bigger button with more padding."
             inline="true"/>
+    <w-100 jcr:primaryType="kes:ComponentVariation"
+           jcr:title="Full width"
+           jcr:description="Stretches the button across the space it has."
+           inline="true"/>
+    <rounded-pill jcr:primaryType="kes:ComponentVariation"
+                  jcr:title="Pill shape"
+                  jcr:description="Fully rounded ends."
+                  inline="true"/>
+    <fw-bold jcr:primaryType="kes:ComponentVariation"
+             jcr:title="Bold text"
+             jcr:description="Heavier letters on the button."
+             inline="true"/>
 </jcr:root>
