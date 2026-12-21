@@ -7,7 +7,7 @@
           mutuallyExclusive="{Boolean}true">
     <is-widescreen jcr:primaryType="kes:ComponentVariation"
                    jcr:title="Wide"
-                   jcr:description="Fills the screen up to 1216 px wide, then stays at 1152 px."
+                   jcr:description="Fills the screen up to 1216 px wide, then 1152 px, and 1344 px from 1408 px."
                    inline="true"/>
     <is-fullhd jcr:primaryType="kes:ComponentVariation"
                jcr:title="Extra wide"

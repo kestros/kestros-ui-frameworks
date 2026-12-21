@@ -7,7 +7,7 @@
           mutuallyExclusive="{Boolean}true">
     <is-variable jcr:primaryType="kes:ComponentVariation"
                  jcr:title="Standard gaps"
-                 jcr:description="The usual 0.75rem between cards."
+                 jcr:description="The usual 1.5rem between cards."
                  inline="true"/>
     <is-gapless jcr:primaryType="kes:ComponentVariation"
                 jcr:title="No gaps"
