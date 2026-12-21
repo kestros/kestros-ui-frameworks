@@ -85,4 +85,20 @@
             jcr:title="Push to the bottom"
             jcr:description="Sits at the bottom of a column of items."
             inline="true"/>
+    <container-narrow jcr:primaryType="kes:ComponentVariation"
+                     jcr:title="Narrow page width (960px)"
+                     jcr:description="Caps the containers directly inside at 960px wide, as on the pricing and product examples."
+                     inline="true"/>
+    <pricing-header jcr:primaryType="kes:ComponentVariation"
+                   jcr:title="Narrow intro (700px)"
+                   jcr:description="Caps the width at 700px for an intro block; pair with Centered."
+                   inline="true"/>
+    <cover-container jcr:primaryType="kes:ComponentVariation"
+                    jcr:title="Cover column (42em)"
+                    jcr:description="Caps the width at 42em, the cover example’s centered column."
+                    inline="true"/>
+    <flex-md-equal jcr:primaryType="kes:ComponentVariation"
+                  jcr:title="Equal widths from tablet"
+                  jcr:description="Items placed side by side share the width evenly from 768px wide."
+                  inline="true"/>
 </jcr:root>

@@ -97,4 +97,8 @@
                jcr:title="Slightly faded"
                jcr:description="Shown at 75% strength."
                inline="true"/>
+    <blog-post-meta jcr:primaryType="kes:ComponentVariation"
+                   jcr:title="Blog post byline"
+                   jcr:description="Grey byline text with 1.25rem below."
+                   inline="true"/>
 </jcr:root>

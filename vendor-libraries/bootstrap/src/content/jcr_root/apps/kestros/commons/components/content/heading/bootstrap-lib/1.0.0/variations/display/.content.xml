@@ -73,4 +73,8 @@
          jcr:title="Tight lines"
          jcr:description="Line height of 1."
          inline="true"/>
+    <featurette-heading jcr:primaryType="kes:ComponentVariation"
+                       jcr:title="Featurette heading"
+                       jcr:description="Tighter letters, 50px from 640px wide, and space above from 992px wide."
+                       inline="true"/>
 </jcr:root>

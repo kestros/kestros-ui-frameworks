@@ -157,4 +157,16 @@
             jcr:title="Padding on the left from tablet"
             jcr:description="1rem on the left from 768px wide."
             inline="true"/>
+    <pb-4 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Bottom padding 4"
+         jcr:description="Adds 1.5rem of padding at the bottom."
+         inline="true"/>
+    <pb-5 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Bottom padding 5"
+         jcr:description="Adds 3rem of padding at the bottom."
+         inline="true"/>
+    <mb-0 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="No space below"
+         jcr:description="Removes the space below."
+         inline="true"/>
 </jcr:root>

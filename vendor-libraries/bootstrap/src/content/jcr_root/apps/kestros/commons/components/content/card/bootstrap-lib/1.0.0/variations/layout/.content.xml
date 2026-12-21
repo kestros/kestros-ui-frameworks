@@ -21,4 +21,12 @@
             jcr:title="Push the rest down"
             jcr:description="Takes up spare height, pushing what follows to the bottom."
             inline="true"/>
+    <h-md-250 jcr:primaryType="kes:ComponentVariation"
+             jcr:title="250px tall from tablet"
+             jcr:description="Fixes the card at 250px tall from 768px wide."
+             inline="true"/>
+    <card-img-225 jcr:primaryType="kes:ComponentVariation"
+                 jcr:title="Top image 225px tall"
+                 jcr:description="Shows the top image 225px tall, cropped to fill, at every width."
+                 inline="true"/>
 </jcr:root>

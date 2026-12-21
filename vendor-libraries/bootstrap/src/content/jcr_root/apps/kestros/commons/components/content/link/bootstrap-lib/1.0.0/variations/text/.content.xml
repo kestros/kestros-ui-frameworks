@@ -21,4 +21,12 @@
                 jcr:title="Centered"
                 jcr:description="Centers the link on its own line; pair with Own line."
                 inline="true"/>
+    <blog-header-logo jcr:primaryType="kes:ComponentVariation"
+                     jcr:title="Blog logo"
+                     jcr:description="Large Playfair Display serif text for a blog’s name."
+                     inline="true"/>
+    <icon-link jcr:primaryType="kes:ComponentVariation"
+              jcr:title="Soft underline"
+              jcr:description="A lighter underline set a little lower, as on Bootstrap’s icon links."
+              inline="true"/>
 </jcr:root>
