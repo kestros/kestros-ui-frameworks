@@ -17,4 +17,8 @@
           jcr:title="Large space below"
           jcr:description="Adds 1.5rem below the card."
           inline="true"/>
+    <mb-auto jcr:primaryType="kes:ComponentVariation"
+            jcr:title="Push the rest down"
+            jcr:description="Takes up spare height, pushing what follows to the bottom."
+            inline="true"/>
 </jcr:root>

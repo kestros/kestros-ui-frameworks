@@ -89,4 +89,12 @@
                 jcr:title="Italic"
                 jcr:description="Slanted letters."
                 inline="true"/>
+    <small jcr:primaryType="kes:ComponentVariation"
+          jcr:title="Small"
+          jcr:description="Smaller text, 0.875em."
+          inline="true"/>
+    <opacity-75 jcr:primaryType="kes:ComponentVariation"
+               jcr:title="Slightly faded"
+               jcr:description="Shown at 75% strength."
+               inline="true"/>
 </jcr:root>

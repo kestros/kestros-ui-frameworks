@@ -105,4 +105,8 @@
                jcr:title="Small shadow"
                jcr:description="A faint shadow under the card."
                inline="true"/>
+    <rounded-3 jcr:primaryType="kes:ComponentVariation"
+              jcr:title="Rounder corners"
+              jcr:description="Larger corner rounding."
+              inline="true"/>
 </jcr:root>

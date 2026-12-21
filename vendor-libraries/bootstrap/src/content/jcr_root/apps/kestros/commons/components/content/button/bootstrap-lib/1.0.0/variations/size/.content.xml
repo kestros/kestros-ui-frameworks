@@ -25,4 +25,8 @@
              jcr:title="Bold text"
              jcr:description="Heavier letters on the button."
              inline="true"/>
+    <disabled jcr:primaryType="kes:ComponentVariation"
+             jcr:title="Disabled look"
+             jcr:description="Faded and not clickable."
+             inline="true"/>
 </jcr:root>

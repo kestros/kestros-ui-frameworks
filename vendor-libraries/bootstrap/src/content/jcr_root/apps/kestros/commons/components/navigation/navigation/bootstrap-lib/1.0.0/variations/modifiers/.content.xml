@@ -33,4 +33,8 @@
                              jcr:title="Spread out"
                              jcr:description="Spreads the links evenly across the width."
                              inline="true"/>
+    <float-md-end jcr:primaryType="kes:ComponentVariation"
+                 jcr:title="Float right from tablet"
+                 jcr:description="Floats to the right from 768px wide."
+                 inline="true"/>
 </jcr:root>

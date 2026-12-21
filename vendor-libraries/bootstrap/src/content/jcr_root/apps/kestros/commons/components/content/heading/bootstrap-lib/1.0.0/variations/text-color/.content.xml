@@ -4,7 +4,7 @@
           jcr:primaryType="kes:ComponentVariationGroup"
           jcr:title="Colors and borders"
           jcr:description=""
-          mutuallyExclusive="{Boolean}true">
+          mutuallyExclusive="{Boolean}false">
     <text-primary jcr:primaryType="kes:ComponentVariation"
                   jcr:title="Primary"
                   jcr:description="Text in your theme's main brand color."
@@ -37,4 +37,12 @@
                         jcr:title="Faint"
                         jcr:description="Lighter still than muted text."
                         inline="true"/>
+    <text-body-emphasis jcr:primaryType="kes:ComponentVariation"
+                       jcr:title="Strong text"
+                       jcr:description="The darkest body text colour."
+                       inline="true"/>
+    <border-bottom jcr:primaryType="kes:ComponentVariation"
+                  jcr:title="Line below"
+                  jcr:description="A thin line under the heading."
+                  inline="true"/>
 </jcr:root>

@@ -1,0 +1,8 @@
+<sly data-sly-use.card="${'io.kestros.cms.components.basic.core.content.card.CardDataSourceComponent'}"/>
+<div class="d-flex flex-column flex-lg-row gap-3 align-items-start align-items-lg-center py-3 border-top ${card.inlineVariations}">
+    <img data-sly-test="${card.imageElement}" src="${card.imageElement.imagePath}" alt="${card.imageElement.altText}" class="w-100 flex-lg-shrink-1" height="96" style="object-fit: cover; min-width: 0;"/>
+    <div class="col-lg-8">
+        <h6 data-sly-test="${card.titleElement}" data-sly-element="${card.titleElement.headingType}" class="mb-0 h6">${card.titleElement.headingText}</h6>
+        <small data-sly-test="${card.description}" class="text-body-secondary">${card.description}</small>
+    </div>
+</div>

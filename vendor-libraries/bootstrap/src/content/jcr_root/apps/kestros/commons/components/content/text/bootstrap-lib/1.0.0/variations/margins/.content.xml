@@ -17,4 +17,16 @@
           jcr:title="Large space below"
           jcr:description="Adds 1.5rem below."
           inline="true"/>
+    <mb-1 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Small space below"
+         jcr:description="0.25rem below."
+         inline="true"/>
+    <mb-2 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Space below, small"
+         jcr:description="0.5rem below."
+         inline="true"/>
+    <my-3 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Space above and below"
+         jcr:description="1rem above and below."
+         inline="true"/>
 </jcr:root>

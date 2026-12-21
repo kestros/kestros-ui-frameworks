@@ -13,4 +13,12 @@
              jcr:title="Bold"
              jcr:description="Heavier letters."
              inline="true"/>
+    <fs-4 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Large text"
+         jcr:description="Font size 1.5rem."
+         inline="true"/>
+    <text-center jcr:primaryType="kes:ComponentVariation"
+                jcr:title="Centered"
+                jcr:description="Centers the link on its own line; pair with Own line."
+                inline="true"/>
 </jcr:root>

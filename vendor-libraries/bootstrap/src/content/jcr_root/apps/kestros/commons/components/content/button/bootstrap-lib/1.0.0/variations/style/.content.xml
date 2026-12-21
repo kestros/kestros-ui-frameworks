@@ -73,4 +73,12 @@
                       jcr:title="Dark outline"
                       jcr:description="Outlined button, border and text in near black."
                       inline="true"/>
+    <bg-white jcr:primaryType="kes:ComponentVariation"
+             jcr:title="White background"
+             jcr:description="Forces a white background."
+             inline="true"/>
+    <border-white jcr:primaryType="kes:ComponentVariation"
+                 jcr:title="White border"
+                 jcr:description="Forces a white border."
+                 inline="true"/>
 </jcr:root>

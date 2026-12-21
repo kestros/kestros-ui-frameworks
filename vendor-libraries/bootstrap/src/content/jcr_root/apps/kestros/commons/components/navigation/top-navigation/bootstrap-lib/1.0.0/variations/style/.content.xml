@@ -21,4 +21,12 @@
                       jcr:title="Light background"
                       jcr:description="A very lightly shaded bar."
                       inline="true"/>
+    <border-bottom jcr:primaryType="kes:ComponentVariation"
+                  jcr:title="Line below"
+                  jcr:description="A thin line along the bottom edge."
+                  inline="true"/>
+    <shadow-sm jcr:primaryType="kes:ComponentVariation"
+              jcr:title="Soft shadow"
+              jcr:description="A light shadow under the bar."
+              inline="true"/>
 </jcr:root>

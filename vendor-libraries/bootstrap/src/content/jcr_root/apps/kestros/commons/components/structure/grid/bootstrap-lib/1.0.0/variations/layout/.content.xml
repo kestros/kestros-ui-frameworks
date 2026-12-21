@@ -17,4 +17,16 @@
                      jcr:title="Line up at the bottom"
                      jcr:description="Columns line up along their bottom edge."
                      inline="true"/>
+    <align-items-md-stretch jcr:primaryType="kes:ComponentVariation"
+                           jcr:title="Equal heights from tablet width"
+                           jcr:description="Columns stretch to the tallest one from 768px wide."
+                           inline="true"/>
+    <flex-nowrap jcr:primaryType="kes:ComponentVariation"
+                jcr:title="Keep on one line"
+                jcr:description="Columns never wrap to a new line."
+                inline="true"/>
+    <justify-content-between jcr:primaryType="kes:ComponentVariation"
+                            jcr:title="Spread out"
+                            jcr:description="Columns spread to the edges with the space between them."
+                            inline="true"/>
 </jcr:root>

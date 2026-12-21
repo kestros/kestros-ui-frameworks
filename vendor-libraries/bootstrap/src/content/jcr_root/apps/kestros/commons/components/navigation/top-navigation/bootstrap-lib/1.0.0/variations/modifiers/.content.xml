@@ -17,4 +17,8 @@
                 jcr:title="Sticks on scroll"
                 jcr:description="Scrolls with the page, then sticks to the top."
                 inline="true"/>
+    <navbar-expand-md jcr:primaryType="kes:ComponentVariation"
+                     jcr:title="Open links from tablet width"
+                     jcr:description="Shows the links in the bar from 768px wide instead of 992px."
+                     inline="true"/>
 </jcr:root>

@@ -1,0 +1,15 @@
+<sly data-sly-use.card="${'io.kestros.cms.components.basic.core.content.card.CardDataSourceComponent'}"/>
+<div class="card flex-md-row overflow-hidden ${card.inlineVariations}">
+    <div class="col p-4 d-flex flex-column position-static">
+        <sly data-sly-list.child="${resource.listChildren}">
+            <h3 data-sly-test="${child.name == 'titleElement'}" data-sly-element="${card.titleElement.headingType}" class="card-title mb-0 h3">${card.titleElement.headingText}</h3>
+            <sly data-sly-test="${child.name != 'titleElement' && child.name != 'imageElement' && child.name != 'buttonGroupElement'}"
+                 data-sly-resource="${child.name}"/>
+        </sly>
+        <p data-sly-test="${card.description}" class="card-text mb-auto">${card.description}</p>
+        <sly data-sly-test="${card.buttonGroup}" data-sly-resource="${card.buttonGroup}"/>
+    </div>
+    <div data-sly-test="${card.imageElement}" class="col-auto d-none d-lg-block">
+        <img src="${card.imageElement.imagePath}" alt="${card.imageElement.altText}" width="200" height="250" style="object-fit: cover;"/>
+    </div>
+</div>

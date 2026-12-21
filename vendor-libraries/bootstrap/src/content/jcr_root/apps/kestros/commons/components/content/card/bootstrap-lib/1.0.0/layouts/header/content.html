@@ -1,7 +1,7 @@
 <sly data-sly-use.card="${'io.kestros.cms.components.basic.core.content.card.CardDataSourceComponent'}"/>
 <div class="card ${card.inlineVariations}">
     <div data-sly-test="${card.titleElement}" class="card-header py-3">
-        <h4 class="my-0 fw-normal">${card.titleElement.headingText}</h4>
+        <h4 data-sly-element="${card.titleElement.headingType}" class="my-0 fw-normal h4">${card.titleElement.headingText}</h4>
     </div>
     <div class="card-body">
         <sly data-sly-list.child="${resource.listChildren}">

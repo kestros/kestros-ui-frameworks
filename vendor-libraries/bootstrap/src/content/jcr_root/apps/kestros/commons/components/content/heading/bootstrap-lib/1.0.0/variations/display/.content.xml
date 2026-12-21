@@ -69,4 +69,8 @@
                 jcr:title="Italic"
                 jcr:description="Slanted letters."
                 inline="true"/>
+    <lh-1 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Tight lines"
+         jcr:description="Line height of 1."
+         inline="true"/>
 </jcr:root>

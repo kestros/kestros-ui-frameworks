@@ -4,7 +4,7 @@
           jcr:primaryType="kes:ComponentVariationGroup"
           jcr:title="Margins and padding"
           jcr:description=""
-          mutuallyExclusive="{Boolean}true">
+          mutuallyExclusive="{Boolean}false">
     <g-0 jcr:primaryType="kes:ComponentVariation"
          jcr:title="No gaps"
          jcr:description="Items touch, with no space between columns or rows."
@@ -28,5 +28,9 @@
     <g-5 jcr:primaryType="kes:ComponentVariation"
          jcr:title="Extra large gaps"
          jcr:description="3rem between columns and rows."
+         inline="true"/>
+    <mb-3 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Space below"
+         jcr:description="1rem below the list."
          inline="true"/>
 </jcr:root>

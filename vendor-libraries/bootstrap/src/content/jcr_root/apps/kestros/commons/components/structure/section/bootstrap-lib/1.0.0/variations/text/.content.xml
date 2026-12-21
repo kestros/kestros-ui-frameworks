@@ -17,4 +17,16 @@
               jcr:title="Align right"
               jcr:description="Lines the text up on the right."
               inline="true"/>
+    <lead jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Lead text"
+         jcr:description="Larger, lighter text for an introduction."
+         inline="true"/>
+    <fw-normal jcr:primaryType="kes:ComponentVariation"
+              jcr:title="Normal weight"
+              jcr:description="Regular font weight."
+              inline="true"/>
+    <lh-1 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Tight lines"
+         jcr:description="Line height of 1."
+         inline="true"/>
 </jcr:root>
