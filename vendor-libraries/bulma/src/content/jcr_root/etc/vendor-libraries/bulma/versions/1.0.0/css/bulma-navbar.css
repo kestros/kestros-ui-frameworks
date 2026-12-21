@@ -1,0 +1,24 @@
+/*
+ * Nested top navigation (#2311). Bulma has no nested navbar dropdown: its
+ * `.navbar-item.is-hoverable:hover .navbar-dropdown` opens every dropdown under the hovered
+ * item at once, each at `top: 100%`, so a third level covers the items below it. Here a
+ * dropdown inside a dropdown opens only while its own item is hovered or focused, beside
+ * that item. Touch viewports keep Bulma's stacked menu.
+ */
+@media screen and (min-width: 1024px) {
+  .navbar-dropdown .navbar-item.has-dropdown {
+    padding: 0;
+  }
+  .navbar-dropdown .navbar-item.has-dropdown > .navbar-link {
+    padding-bottom: 0.375rem;
+    padding-top: 0.375rem;
+    padding-inline-start: 1rem;
+  }
+  .navbar-dropdown .navbar-item.has-dropdown > .navbar-dropdown {
+    inset-inline-start: 100%;
+    top: 0;
+  }
+  .navbar-dropdown .navbar-item.has-dropdown:not(:hover):not(:focus-within) > .navbar-dropdown {
+    display: none;
+  }
+}
