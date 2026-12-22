@@ -2,13 +2,15 @@
 <jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
           xmlns:kes="http://kestros.io/kes/1.0"
           jcr:primaryType="kes:ComponentVariationGroup"
-          jcr:title="Gap"
+          jcr:title="Margins and padding"
           jcr:description=""
           mutuallyExclusive="{Boolean}true">
     <is-variable jcr:primaryType="kes:ComponentVariation"
-                 jcr:title="Variable Gap"
+                 jcr:title="Standard gaps"
+                 jcr:description="The usual 1.5rem between cards."
                  inline="true"/>
     <is-gapless jcr:primaryType="kes:ComponentVariation"
-                jcr:title="No Gap"
+                jcr:title="No gaps"
+                jcr:description="Cards touch, with no space between them."
                 inline="true"/>
 </jcr:root>

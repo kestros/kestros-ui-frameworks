@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Layout"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}false">
+    <container-narrow jcr:primaryType="kes:ComponentVariation"
+                     jcr:title="Narrow page width (960px)"
+                     jcr:description="Caps the containers directly inside at 960px wide, as on the pricing and product examples."
+                     inline="true"/>
+    <pricing-header jcr:primaryType="kes:ComponentVariation"
+                   jcr:title="Narrow intro (700px)"
+                   jcr:description="Caps the width at 700px for an intro block; pair with Centered."
+                   inline="true"/>
+    <cover-container jcr:primaryType="kes:ComponentVariation"
+                    jcr:title="Cover column (42em)"
+                    jcr:description="Caps the width at 42em, the cover example’s centered column."
+                    inline="true"/>
+    <flex-md-equal jcr:primaryType="kes:ComponentVariation"
+                  jcr:title="Equal widths from tablet"
+                  jcr:description="Items placed side by side share the width evenly from 768px wide."
+                  inline="true"/>
+</jcr:root>

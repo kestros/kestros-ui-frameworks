@@ -6,7 +6,7 @@
         </div>
         <div class="col-md-8">
             <div class="card-body">
-                <h5 data-sly-test="${card.titleElement}" data-sly-element="${card.titleElement.headingType}" class="card-title h5">${card.titleElement.headingText}</h5>
+                <h5 data-sly-test="${card.titleElement}" class="card-title">${card.titleElement.headingText}</h5>
                 <p data-sly-test="${card.description}" class="card-text">${card.description}</p>
                 <sly data-sly-test="${card.buttonGroup}" data-sly-resource="${card.buttonGroup}"/>
             </div>

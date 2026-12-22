@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Extras"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}false">
+    <float-end jcr:primaryType="kes:ComponentVariation"
+              jcr:title="Float right"
+              jcr:description="Floats to the right with other content flowing beside it."
+              inline="true"/>
+    <stretched-link jcr:primaryType="kes:ComponentVariation"
+                   jcr:title="Whole box clickable"
+                   jcr:description="Makes the whole surrounding card or box follow the link."
+                   inline="true"/>
+    <text-decoration-none jcr:primaryType="kes:ComponentVariation"
+                          jcr:title="No underline"
+                          jcr:description="Shows the link without an underline."
+                          inline="true"/>
+    <fw-bold jcr:primaryType="kes:ComponentVariation"
+             jcr:title="Bold"
+             jcr:description="Heavier letters."
+             inline="true"/>
+    <fs-4 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Large text"
+         jcr:description="Font size 1.5rem."
+         inline="true"/>
+    <text-center jcr:primaryType="kes:ComponentVariation"
+                jcr:title="Centered"
+                jcr:description="Centers the link on its own line; pair with Own line."
+                inline="true"/>
+</jcr:root>
