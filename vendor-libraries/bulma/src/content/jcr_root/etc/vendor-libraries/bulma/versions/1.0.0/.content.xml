@@ -6,4 +6,5 @@
           jcr:title="Bulma 1.0.0 (Bulma CSS 1.0.4)"
           jcr:description=""
           kes:libraryCode="bulma-lib"
+          documentationUrl="https://bulma.io/documentation/"
 />

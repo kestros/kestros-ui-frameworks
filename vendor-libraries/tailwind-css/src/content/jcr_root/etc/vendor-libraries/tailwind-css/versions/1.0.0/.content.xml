@@ -6,4 +6,5 @@
           jcr:title="Tailwind 1.0.0 (Tailwind CSS 3.4.17)"
           jcr:description=""
           kes:libraryCode="tailwind-css"
+          documentationUrl="https://v3.tailwindcss.com/docs"
 />

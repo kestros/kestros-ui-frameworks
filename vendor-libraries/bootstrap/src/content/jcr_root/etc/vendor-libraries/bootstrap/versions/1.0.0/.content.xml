@@ -6,4 +6,5 @@
           jcr:title="Bootstrap 1.0.0 (Bootstrap CSS 5.3.8)"
           jcr:description=""
           kes:libraryCode="bootstrap-lib"
+          documentationUrl="https://getbootstrap.com/docs/5.3/"
 />
