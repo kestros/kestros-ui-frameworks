@@ -2,9 +2,9 @@
 <jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
           xmlns:kes="http://kestros.io/kes/1.0"
           jcr:primaryType="kes:ComponentVariationGroup"
-          jcr:title="Colors and borders"
+          jcr:title="Text color"
           jcr:description=""
-          mutuallyExclusive="{Boolean}false">
+          mutuallyExclusive="{Boolean}true">
     <text-primary jcr:primaryType="kes:ComponentVariation"
                   jcr:title="Primary"
                   jcr:description="Text in your theme's main brand color."
@@ -41,8 +41,4 @@
                        jcr:title="Strong text"
                        jcr:description="The darkest body text colour."
                        inline="true"/>
-    <border-bottom jcr:primaryType="kes:ComponentVariation"
-                  jcr:title="Line below"
-                  jcr:description="A thin line under the heading."
-                  inline="true"/>
 </jcr:root>

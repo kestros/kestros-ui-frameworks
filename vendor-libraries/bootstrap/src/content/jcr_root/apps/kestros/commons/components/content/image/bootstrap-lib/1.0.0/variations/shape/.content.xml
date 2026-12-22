@@ -2,9 +2,9 @@
 <jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
           xmlns:kes="http://kestros.io/kes/1.0"
           jcr:primaryType="kes:ComponentVariationGroup"
-          jcr:title="Image look"
+          jcr:title="Shape"
           jcr:description=""
-          mutuallyExclusive="{Boolean}false">
+          mutuallyExclusive="{Boolean}true">
     <rounded jcr:primaryType="kes:ComponentVariation"
              jcr:title="Rounded corners"
              jcr:description="Softens the corners of the image."
@@ -17,8 +17,4 @@
                    jcr:title="Framed thumbnail"
                    jcr:description="Adds a thin border and rounded frame."
                    inline="true"/>
-    <object-fit-cover jcr:primaryType="kes:ComponentVariation"
-                      jcr:title="Crop to fill"
-                      jcr:description="Crops the picture to fill its box without stretching."
-                      inline="true"/>
 </jcr:root>
