@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Table look"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}false">
+    <is-narrow jcr:primaryType="kes:ComponentVariation"
+               jcr:title="Compact"
+               jcr:description="Less cell padding for a tighter table."
+               inline="true"/>
+    <is-fullwidth jcr:primaryType="kes:ComponentVariation"
+                  jcr:title="Full width"
+                  jcr:description="Stretches the table across its container."
+                  inline="true"/>
+</jcr:root>
