@@ -30,9 +30,6 @@
 .cover-container {
   max-width: 42em;
 }
-.flex-equal > * {
-  flex: 1;
-}
 @media (min-width: 768px) {
   .flex-md-equal > * {
     flex: 1;
@@ -141,7 +138,7 @@
   z-index: 10;
 }
 @media (min-width: 40em) {
-  .carousel-caption p {
+  .carousel-slide .carousel-caption p {
     margin-bottom: 1.25rem;
     font-size: 1.25rem;
     line-height: 1.4;
@@ -160,7 +157,8 @@
   height: 140px;
 }
 .featurette-divider {
-  margin: 5rem 0;
+  margin-top: 5rem;
+  margin-bottom: 5rem;
   color: inherit;
   border: 0;
   border-top: var(--bs-border-width) solid;
@@ -216,9 +214,6 @@
 .nav-plain-links .nav-link:hover,
 .nav-plain-links .nav-link:focus {
   color: var(--bs-emphasis-color);
-}
-.h-250 {
-  height: 250px;
 }
 @media (min-width: 768px) {
   .h-md-250 {

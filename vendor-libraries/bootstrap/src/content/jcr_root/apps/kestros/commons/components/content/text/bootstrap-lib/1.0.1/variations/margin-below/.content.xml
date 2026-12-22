@@ -25,4 +25,8 @@
          jcr:title="Space below, small"
          jcr:description="0.5rem below."
          inline="true"/>
+    <mb-auto jcr:primaryType="kes:ComponentVariation"
+            jcr:title="Push what follows down"
+            jcr:description="Takes up the free space below it, so what follows sits at the bottom."
+            inline="true"/>
 </jcr:root>

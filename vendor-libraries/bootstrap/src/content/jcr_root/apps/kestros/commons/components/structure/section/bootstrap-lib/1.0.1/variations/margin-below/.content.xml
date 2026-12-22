@@ -21,4 +21,8 @@
          jcr:title="Space below"
          jcr:description="1rem below the box."
          inline="true"/>
+    <mb-0 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="No space below"
+         jcr:description="Removes the space below."
+         inline="true"/>
 </jcr:root>

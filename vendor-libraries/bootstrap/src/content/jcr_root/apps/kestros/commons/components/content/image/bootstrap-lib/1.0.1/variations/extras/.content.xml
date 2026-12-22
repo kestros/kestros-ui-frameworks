@@ -17,4 +17,8 @@
                       jcr:title="Crop to fill"
                       jcr:description="Crops the picture to fill its box without stretching."
                       inline="true"/>
+    <img-140 jcr:primaryType="kes:ComponentVariation"
+            jcr:title="140px square"
+            jcr:description="Shows the picture at 140 by 140 pixels; pair with Circle for a round picture."
+            inline="true"/>
 </jcr:root>

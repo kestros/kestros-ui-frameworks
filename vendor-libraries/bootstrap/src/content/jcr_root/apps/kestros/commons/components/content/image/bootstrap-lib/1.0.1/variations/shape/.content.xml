@@ -17,8 +17,4 @@
                    jcr:title="Framed thumbnail"
                    jcr:description="Adds a thin border and rounded frame."
                    inline="true"/>
-    <img-140 jcr:primaryType="kes:ComponentVariation"
-            jcr:title="140px square"
-            jcr:description="Shows the picture at 140 by 140 pixels; pair with Circle for a round picture."
-            inline="true"/>
 </jcr:root>

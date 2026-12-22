@@ -17,4 +17,8 @@
               jcr:title="Soft shadow"
               jcr:description="A light shadow under the bar."
               inline="true"/>
+    <container-narrow jcr:primaryType="kes:ComponentVariation"
+                     jcr:title="Narrow page width (960px)"
+                     jcr:description="Caps the containers directly inside at 960px wide, as on the pricing and product examples."
+                     inline="true"/>
 </jcr:root>

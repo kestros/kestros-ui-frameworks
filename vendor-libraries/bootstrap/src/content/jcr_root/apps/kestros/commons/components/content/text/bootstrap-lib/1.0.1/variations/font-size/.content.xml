@@ -37,8 +37,4 @@
           jcr:title="Small"
           jcr:description="Smaller text, 0.875em."
           inline="true"/>
-    <blog-post-meta jcr:primaryType="kes:ComponentVariation"
-                   jcr:title="Blog post byline"
-                   jcr:description="Grey byline text with 1.25rem below."
-                   inline="true"/>
 </jcr:root>

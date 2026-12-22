@@ -17,4 +17,8 @@
               jcr:title="Rounder corners"
               jcr:description="Larger corner rounding."
               inline="true"/>
+    <card-header-primary jcr:primaryType="kes:ComponentVariation"
+                        jcr:title="Highlighted header"
+                        jcr:description="White header text on the primary colour; for the With header layout."
+                        inline="true"/>
 </jcr:root>
