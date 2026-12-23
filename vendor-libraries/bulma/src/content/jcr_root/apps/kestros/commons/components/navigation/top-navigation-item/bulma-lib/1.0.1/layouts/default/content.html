@@ -1,2 +1,9 @@
 <sly data-sly-use.topNavItem="${'io.kestros.cms.components.basic.core.navigation.topnav.TopNavigationItemDataSourceComponent'}"/>
-<a class="navbar-item ${topNavItem.inlineVariations}" href="${topNavItem.href}">${topNavItem.text}</a>
+<sly data-sly-test.hasChildren="${topNavItem.navigationItems}"/>
+<a data-sly-test="${!hasChildren}" class="navbar-item ${topNavItem.inlineVariations}" href="${topNavItem.href}">${topNavItem.text}</a>
+<div data-sly-test="${hasChildren}" class="navbar-item has-dropdown is-hoverable ${topNavItem.inlineVariations}">
+    <a class="navbar-link" href="${topNavItem.href}">${topNavItem.text}</a>
+    <div class="navbar-dropdown" data-sly-list.child="${topNavItem.navigationItemLinks}">
+        <sly data-sly-resource="${child}"/>
+    </div>
+</div>
