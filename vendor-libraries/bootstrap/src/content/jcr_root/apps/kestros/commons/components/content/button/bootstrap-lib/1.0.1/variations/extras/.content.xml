@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Extras"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}false">
+    <w-100 jcr:primaryType="kes:ComponentVariation"
+           jcr:title="Full width"
+           jcr:description="Stretches the button across the space it has."
+           inline="true"/>
+    <rounded-pill jcr:primaryType="kes:ComponentVariation"
+                  jcr:title="Pill shape"
+                  jcr:description="Fully rounded ends."
+                  inline="true"/>
+    <fw-bold jcr:primaryType="kes:ComponentVariation"
+             jcr:title="Bold text"
+             jcr:description="Heavier letters on the button."
+             inline="true"/>
+    <disabled jcr:primaryType="kes:ComponentVariation"
+             jcr:title="Disabled look"
+             jcr:description="Faded and not clickable."
+             inline="true"/>
+    <bg-white jcr:primaryType="kes:ComponentVariation"
+             jcr:title="White background"
+             jcr:description="Forces a white background."
+             inline="true"/>
+    <border-white jcr:primaryType="kes:ComponentVariation"
+                 jcr:title="White border"
+                 jcr:description="Forces a white border."
+                 inline="true"/>
+</jcr:root>

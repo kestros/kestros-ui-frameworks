@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Position"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}true">
+    <float-end jcr:primaryType="kes:ComponentVariation"
+              jcr:title="Float right"
+              jcr:description="Floats to the right of its box."
+              inline="true"/>
+    <float-start jcr:primaryType="kes:ComponentVariation"
+                jcr:title="Float left"
+                jcr:description="Floats to the left of its box."
+                inline="true"/>
+</jcr:root>

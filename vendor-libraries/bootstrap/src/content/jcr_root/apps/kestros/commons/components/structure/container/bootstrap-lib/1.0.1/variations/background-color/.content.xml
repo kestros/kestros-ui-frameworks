@@ -49,4 +49,20 @@
                       jcr:title="Faint background"
                       jcr:description="A very lightly shaded version of the page background."
                       inline="true"/>
+    <text-bg-primary jcr:primaryType="kes:ComponentVariation"
+                     jcr:title="Primary background, readable text"
+                     jcr:description="Main brand color, with text that stays readable."
+                     inline="true"/>
+    <text-bg-secondary jcr:primaryType="kes:ComponentVariation"
+                       jcr:title="Secondary background, readable text"
+                       jcr:description="Second color, usually gray, with readable text."
+                       inline="true"/>
+    <text-bg-light jcr:primaryType="kes:ComponentVariation"
+                   jcr:title="Light background, readable text"
+                   jcr:description="Very light gray, with readable text."
+                   inline="true"/>
+    <text-bg-dark jcr:primaryType="kes:ComponentVariation"
+                  jcr:title="Dark background, readable text"
+                  jcr:description="Near black, with readable text."
+                  inline="true"/>
 </jcr:root>

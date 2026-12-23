@@ -1,0 +1,13 @@
+<sly data-sly-use.topNav="${'io.kestros.cms.components.basic.core.navigation.topnav.TopNavigationDataSourceComponent'}"/>
+<header class="d-flex flex-column flex-md-row align-items-center ${topNav.inlineVariations}">
+    <a class="d-flex align-items-center link-body-emphasis text-decoration-none" href="${properties.brandHref || '#'}">
+        <sly data-sly-test="${topNav.image}" data-sly-resource="${topNav.image}"/>
+        <span class="fs-4">${topNav.brandName}</span>
+    </a>
+    <nav class="d-inline-flex gap-3 mt-2 mt-md-0 ms-md-auto">
+        <sly data-sly-list.item="${topNav.navigationLinkElements}">
+            <a class="py-2 link-body-emphasis text-decoration-none" href="${item.href}"
+               data-sly-attribute.aria-current="${item.active ? 'page' : ''}">${item.text}</a>
+        </sly>
+    </nav>
+</header>
