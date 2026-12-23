@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Text style"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}false">
+    <fst-italic jcr:primaryType="kes:ComponentVariation"
+                jcr:title="Italic"
+                jcr:description="Slanted letters."
+                inline="true"/>
+    <opacity-75 jcr:primaryType="kes:ComponentVariation"
+               jcr:title="Slightly faded"
+               jcr:description="Shown at 75% strength."
+               inline="true"/>
+    <blog-post-meta jcr:primaryType="kes:ComponentVariation"
+                   jcr:title="Blog post byline"
+                   jcr:description="Grey byline text with 1.25rem below."
+                   inline="true"/>
+</jcr:root>

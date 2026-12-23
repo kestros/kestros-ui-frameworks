@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Padding below"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}true">
+    <pb-2 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Small padding below"
+         jcr:description="0.5rem under the contents."
+         inline="true"/>
+    <pb-3 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Padding below"
+         jcr:description="1rem under the contents."
+         inline="true"/>
+    <pb-4 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Bottom padding 4"
+         jcr:description="Adds 1.5rem of padding at the bottom."
+         inline="true"/>
+    <pb-5 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Bottom padding 5"
+         jcr:description="Adds 3rem of padding at the bottom."
+         inline="true"/>
+</jcr:root>

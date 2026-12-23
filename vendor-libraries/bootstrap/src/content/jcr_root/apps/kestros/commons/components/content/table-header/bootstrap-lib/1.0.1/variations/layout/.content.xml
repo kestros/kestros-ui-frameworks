@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Layout"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}true">
+    <w-22 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Column width 22%"
+         jcr:description="Sets the column to 22% of the table width."
+         inline="true"/>
+    <w-34 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Column width 34%"
+         jcr:description="Sets the column to 34% of the table width."
+         inline="true"/>
+</jcr:root>

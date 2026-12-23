@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Extras"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}false">
+    <d-block jcr:primaryType="kes:ComponentVariation"
+            jcr:title="Own line"
+            jcr:description="Takes a full line of its own."
+            inline="true"/>
+    <mx-auto jcr:primaryType="kes:ComponentVariation"
+            jcr:title="Centered"
+            jcr:description="Centered in its box; pair with Own line."
+            inline="true"/>
+    <object-fit-cover jcr:primaryType="kes:ComponentVariation"
+                      jcr:title="Crop to fill"
+                      jcr:description="Crops the picture to fill its box without stretching."
+                      inline="true"/>
+    <img-140 jcr:primaryType="kes:ComponentVariation"
+            jcr:title="140px square"
+            jcr:description="Shows the picture at 140 by 140 pixels; pair with Circle for a round picture."
+            inline="true"/>
+</jcr:root>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Navigation look"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}false">
+    <nav-masthead jcr:primaryType="kes:ComponentVariation"
+                 jcr:title="Cover masthead links"
+                 jcr:description="Bold faded-white links with a white underline on the current page, for dark backgrounds."
+                 inline="true"/>
+    <nav-plain-links jcr:primaryType="kes:ComponentVariation"
+                    jcr:title="Dark links"
+                    jcr:description="Links in the strong body colour instead of the link colour."
+                    inline="true"/>
+</jcr:root>
