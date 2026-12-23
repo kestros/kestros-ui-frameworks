@@ -1,0 +1,14 @@
+<sly data-sly-use.topNavItem="${'io.kestros.cms.components.basic.core.navigation.topnav.TopNavigationItemDataSourceComponent'}"/>
+<sly data-sly-test.hasChildren="${topNavItem.navigationItems}"/>
+<li class="nav-item${hasChildren ? ' dropdown' : ''} ${topNavItem.inlineVariations}">
+    <a class="nav-link${hasChildren ? ' dropdown-toggle' : ''}${topNavItem.active ? ' active' : ''}" href="${topNavItem.href}"
+       data-sly-attribute.role="${hasChildren ? 'button' : ''}"
+       data-sly-attribute.data-bs-toggle="${hasChildren ? 'dropdown' : ''}"
+       data-sly-attribute.data-bs-auto-close="${hasChildren ? 'outside' : ''}"
+       data-sly-attribute.aria-expanded="${hasChildren ? 'false' : ''}"
+       data-sly-attribute.aria-current="${topNavItem.active ? 'page' : ''}">${topNavItem.text}</a>
+    <ul data-sly-test="${hasChildren}" class="dropdown-menu"
+        data-sly-list.child="${topNavItem.navigationItemLinks}">
+        <sly data-sly-resource="${child}"/>
+    </ul>
+</li>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Margins and padding"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}true">
+    <is-medium jcr:primaryType="kes:ComponentVariation"
+               jcr:title="Large inner spacing"
+               jcr:description="9rem above and below, 4.5rem at the sides, on wide screens."
+               inline="true"/>
+    <is-large jcr:primaryType="kes:ComponentVariation"
+              jcr:title="Extra large inner spacing"
+              jcr:description="18rem above and below, 6rem at the sides, on wide screens."
+              inline="true"/>
+</jcr:root>

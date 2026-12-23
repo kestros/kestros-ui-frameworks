@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Colors and borders"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}false">
+    <has-shadow jcr:primaryType="kes:ComponentVariation"
+                jcr:title="Drop shadow"
+                jcr:description="A soft shadow under the card."
+                inline="true"/>
+    <has-background-primary jcr:primaryType="kes:ComponentVariation"
+                            jcr:title="Primary background"
+                            jcr:description="Card background in your theme's main brand color."
+                            inline="true"/>
+    <has-background-dark jcr:primaryType="kes:ComponentVariation"
+                         jcr:title="Dark background"
+                         jcr:description="Card background in near black."
+                         inline="true"/>
+</jcr:root>
