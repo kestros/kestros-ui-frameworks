@@ -25,12 +25,12 @@
   <parent>
     <groupId>io.kestros.cms</groupId>
     <artifactId>kestros-vendor-libraries</artifactId>
-    <version>0.1.0-SNAPSHOT</version>
+    <version>0.1.1-SNAPSHOT</version>
   </parent>
 
   <groupId>io.kestros.vendor-libraries</groupId>
   <artifactId>kestros-leaflet</artifactId>
-  <version>0.1.0-SNAPSHOT</version>
+  <version>0.1.1-SNAPSHOT</version>
 
   <name>Kestros Leaflet</name>
   <description></description>
@@ -68,6 +68,24 @@
   </dependencies>
 
   <build>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <groupId>org.apache.rat</groupId>
+          <artifactId>apache-rat-plugin</artifactId>
+          <configuration>
+            <excludes combine.children="append">
+              <!-- Released version folders are never edited (D-CMS-138), so they get no licence
+                   header here; a header goes into the next version folder of each library (#947). -->
+              <exclude>src/main/resources/apps/kestros/commons/components/content/map/etc/vendor-libraries/leaflet/versions/1.7.1/**</exclude>
+              <exclude>src/main/resources/etc/vendor-libraries/leaflet/versions/1.7.1/**</exclude>
+              <!-- JSON has no comment syntax, so it cannot carry a licence header. -->
+              <exclude>src/main/resources/**/*.json</exclude>
+            </excludes>
+          </configuration>
+        </plugin>
+      </plugins>
+    </pluginManagement>
     <resources>
       <resource>
         <directory>src/main/resources</directory>

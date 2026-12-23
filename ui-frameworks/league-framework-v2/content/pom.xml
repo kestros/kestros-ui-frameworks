@@ -29,7 +29,7 @@
 
     <groupId>io.kestros.samples</groupId>
     <artifactId>league-framework-v2-content</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
+    <version>1.0.1-SNAPSHOT</version>
     <packaging>bundle</packaging>
 
     <name>League Framework v2 — Content</name>
@@ -44,6 +44,21 @@
     </dependencies>
 
     <build>
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>org.apache.rat</groupId>
+                    <artifactId>apache-rat-plugin</artifactId>
+                    <configuration>
+                        <excludes combine.children="append">
+                            <!-- Released version folders are never edited (D-CMS-138), so they get no licence
+                                 header here; a header goes into the next version folder of each library (#947). -->
+                            <exclude>src/content/jcr_root/etc/ui-frameworks/league-framework-v2/versions/0.0.1/**</exclude>
+                        </excludes>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </pluginManagement>
         <sourceDirectory>src/main/java</sourceDirectory>
         <testSourceDirectory>src/test/java</testSourceDirectory>
         <resources>

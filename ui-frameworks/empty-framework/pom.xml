@@ -69,6 +69,26 @@
     </dependencies>
 
     <build>
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>org.apache.rat</groupId>
+                    <artifactId>apache-rat-plugin</artifactId>
+                    <configuration>
+                        <excludes combine.children="append">
+                            <!-- Released version folders are never edited (D-CMS-138), so they get no licence
+                                 header here; a header goes into the next version folder of each library (#947). -->
+                            <exclude>src/content/jcr_root/etc/ui-frameworks/empty-framework/versions/0.0.1/**</exclude>
+                            <exclude>src/content/jcr_root/libs/kestros/ui-frameworks/empty-framework/versions/0.0.1/**</exclude>
+                            <exclude>src/main/resources/etc/ui-frameworks/empty-framework/versions/0.0.1/**</exclude>
+                            <exclude>src/main/resources/libs/kestros/ui-frameworks/empty-framework/versions/0.0.1/**</exclude>
+                            <!-- JSON has no comment syntax, so it cannot carry a licence header. -->
+                            <exclude>src/main/resources/**/*.json</exclude>
+                        </excludes>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </pluginManagement>
         <resources>
             <resource>
                 <directory>src/main/resources</directory>

@@ -30,7 +30,7 @@
 
     <groupId>io.kestros.vendor-libraries</groupId>
     <artifactId>bootstrap-library</artifactId>
-    <version>0.1.4-SNAPSHOT</version>
+    <version>0.1.5-SNAPSHOT</version>
     <name>Bootstrap UI Library</name>
     <packaging>bundle</packaging>
 
@@ -40,6 +40,22 @@
     </properties>
 
     <build>
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>org.apache.rat</groupId>
+                    <artifactId>apache-rat-plugin</artifactId>
+                    <configuration>
+                        <excludes combine.children="append">
+                            <!-- Released version folders are never edited (D-CMS-138), so they get no licence
+                                 header here; a header goes into the next version folder of each library (#947). -->
+                            <exclude>src/content/jcr_root/apps/kestros/commons/components/**/bootstrap-lib/1.0.0/**</exclude>
+                            <exclude>src/content/jcr_root/etc/vendor-libraries/bootstrap/versions/1.0.0/**</exclude>
+                        </excludes>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </pluginManagement>
         <resources>
             <resource>
                 <directory>src/content/jcr_root</directory>

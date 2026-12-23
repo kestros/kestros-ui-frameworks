@@ -30,7 +30,7 @@
 
     <groupId>io.kestros.cms</groupId>
     <artifactId>kestros-io-site-framework</artifactId>
-    <version>0.0.1-SNAPSHOT</version>
+    <version>0.0.2-SNAPSHOT</version>
     <name>Kestros IO Site Framework</name>
     <packaging>bundle</packaging>
 
@@ -40,6 +40,22 @@
     </properties>
 
     <build>
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>org.apache.rat</groupId>
+                    <artifactId>apache-rat-plugin</artifactId>
+                    <configuration>
+                        <excludes combine.children="append">
+                            <!-- Released version folders are never edited (D-CMS-138), so they get no licence
+                                 header here; a header goes into the next version folder of each library (#947). -->
+                            <exclude>src/content/jcr_root/apps/kestros/commons/components/**/kestros-io-site/0.1.0/**</exclude>
+                            <exclude>src/content/jcr_root/etc/ui-frameworks/kestros-io-site/versions/0.1.0/**</exclude>
+                        </excludes>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </pluginManagement>
         <resources>
             <resource>
                 <directory>src/content/jcr_root</directory>

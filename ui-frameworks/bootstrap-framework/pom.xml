@@ -31,7 +31,7 @@
 
   <groupId>io.kestros.cms</groupId>
   <artifactId>kestros-bootstrap-framework</artifactId>
-  <version>0.1.1</version>
+  <version>0.1.2-SNAPSHOT</version>
 
   <name>Kestros Bootstrap Framework</name>
   <description></description>
@@ -61,6 +61,21 @@
   </properties>
 
   <build>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <groupId>org.apache.rat</groupId>
+          <artifactId>apache-rat-plugin</artifactId>
+          <configuration>
+            <excludes combine.children="append">
+              <!-- Released version folders are never edited (D-CMS-138), so they get no licence
+                   header here; a header goes into the next version folder of each library (#947). -->
+              <exclude>src/content/jcr_root/etc/ui-frameworks/bootstrap/versions/0.0.1/**</exclude>
+            </excludes>
+          </configuration>
+        </plugin>
+      </plugins>
+    </pluginManagement>
     <sourceDirectory>src/main/java</sourceDirectory>
     <testSourceDirectory>src/test/java</testSourceDirectory>
     <resources>
