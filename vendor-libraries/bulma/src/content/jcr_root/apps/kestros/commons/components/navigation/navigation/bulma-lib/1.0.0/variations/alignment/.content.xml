@@ -2,19 +2,13 @@
 <jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
           xmlns:kes="http://kestros.io/kes/1.0"
           jcr:primaryType="kes:ComponentVariationGroup"
-          jcr:title="Layout"
+          jcr:title="Alignment"
           jcr:description=""
-          mutuallyExclusive="{Boolean}false">
+          mutuallyExclusive="{Boolean}true">
     <is-centered jcr:primaryType="kes:ComponentVariation"
                  jcr:title="Centered"
-                 jcr:description="Centers the tabs in the bar."
                  inline="true"/>
     <is-right jcr:primaryType="kes:ComponentVariation"
               jcr:title="Right"
-              jcr:description="Lines the tabs up on the right."
               inline="true"/>
-    <is-fullwidth jcr:primaryType="kes:ComponentVariation"
-                  jcr:title="Full width"
-                  jcr:description="The tabs share the full width equally."
-                  inline="true"/>
 </jcr:root>
