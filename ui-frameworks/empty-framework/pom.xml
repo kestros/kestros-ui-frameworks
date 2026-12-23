@@ -82,8 +82,9 @@
                             <exclude>src/content/jcr_root/libs/kestros/ui-frameworks/empty-framework/versions/0.0.1/**</exclude>
                             <exclude>src/main/resources/etc/ui-frameworks/empty-framework/versions/0.0.1/**</exclude>
                             <exclude>src/main/resources/libs/kestros/ui-frameworks/empty-framework/versions/0.0.1/**</exclude>
-                            <!-- JSON has no comment syntax, so it cannot carry a licence header. -->
-                            <exclude>src/main/resources/**/*.json</exclude>
+                            <!-- The node of each released version folder above, which is not edited either (D-CMS-138). -->
+                            <exclude>src/main/resources/etc/ui-frameworks/empty-framework/versions/0.0.1.json</exclude>
+                            <exclude>src/main/resources/libs/kestros/ui-frameworks/empty-framework/versions/0.0.1.json</exclude>
                         </excludes>
                     </configuration>
                 </plugin>

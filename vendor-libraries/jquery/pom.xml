@@ -78,8 +78,8 @@
               <!-- Released version folders are never edited (D-CMS-138), so they get no licence
                    header here; a header goes into the next version folder of each library (#947). -->
               <exclude>src/main/resources/etc/vendor-libraries/jquery/versions/1.0.0/**</exclude>
-              <!-- JSON has no comment syntax, so it cannot carry a licence header. -->
-              <exclude>src/main/resources/**/*.json</exclude>
+              <!-- The node of each released version folder above, which is not edited either (D-CMS-138). -->
+              <exclude>src/main/resources/etc/vendor-libraries/jquery/versions/1.0.0.json</exclude>
             </excludes>
           </configuration>
         </plugin>

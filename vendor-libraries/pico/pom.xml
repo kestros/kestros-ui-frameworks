@@ -48,7 +48,8 @@
                     <artifactId>apache-rat-plugin</artifactId>
                     <configuration>
                         <excludes combine.children="append">
-                            <!-- Third-party file under its own licence (MIT); a Kestros header would mislabel it. -->
+                            <!-- Third-party file: Pico CSS keeps its own MIT licence, and a Kestros GPL header would
+                                 misstate it; choosing another project's licence is not ours to do (D-CMS-004). -->
                             <exclude>src/content/jcr_root/etc/vendor-libraries/pico/versions/1.0.0/css/pico.min.css</exclude>
                         </excludes>
                     </configuration>
