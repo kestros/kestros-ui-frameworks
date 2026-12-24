@@ -1,0 +1,8 @@
+# D-CMS-146 build guard baseline (#2757). Read by the layout-model-guard execution in pom.xml.
+# One Ant pattern per line, relative to this directory. Each entry is a component view that
+# still reads raw properties and may not be changed here; say why above it.
+# Never add a file you can fix: add the getter to the basic model and read it in the view.
+
+# Released in release/bootstrap-library/0.1.1; D-CMS-138: released version folders are never
+# edited. bootstrap-lib/1.0.1's default layout is the fixed copy.
+vendor-libraries/bootstrap/src/content/jcr_root/apps/kestros/commons/components/navigation/top-navigation/bootstrap-lib/1.0.0/layouts/default/content.html
