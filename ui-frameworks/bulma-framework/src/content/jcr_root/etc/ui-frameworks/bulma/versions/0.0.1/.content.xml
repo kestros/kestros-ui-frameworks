@@ -6,4 +6,4 @@
           jcr:title="Bulma 0.0.1"
           jcr:description=""
           kes:uiFrameworkCode="bulma"
-          kes:vendorLibraries="[bulma/1.0.0]"/>
+          kes:vendorLibraries="[bulma/1.0.1]"/>

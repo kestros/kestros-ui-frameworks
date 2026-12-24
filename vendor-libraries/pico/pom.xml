@@ -13,7 +13,7 @@
 
     <groupId>io.kestros.vendor-libraries</groupId>
     <artifactId>pico-library</artifactId>
-    <version>0.0.1-SNAPSHOT</version>
+    <version>0.0.2-SNAPSHOT</version>
     <name>Pico CSS Vendor Library</name>
     <description>Pico CSS 2.1.1, a classless CSS framework that styles semantic HTML, with Kestros component views for it.</description>
     <packaging>bundle</packaging>
