@@ -25,12 +25,12 @@
   <parent>
     <groupId>io.kestros.cms</groupId>
     <artifactId>kestros-vendor-libraries</artifactId>
-    <version>0.1.0-SNAPSHOT</version>
+    <version>0.1.1-SNAPSHOT</version>
   </parent>
 
   <groupId>io.kestros.vendor-libraries</groupId>
   <artifactId>kestros-popper</artifactId>
-  <version>0.1.0-SNAPSHOT</version>
+  <version>0.1.1-SNAPSHOT</version>
 
   <name>Kestros Popper</name>
   <description></description>
@@ -68,6 +68,23 @@
   </dependencies>
 
   <build>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <groupId>org.apache.rat</groupId>
+          <artifactId>apache-rat-plugin</artifactId>
+          <configuration>
+            <excludes combine.children="append">
+              <!-- Released version folders are never edited (D-CMS-138), so they get no licence
+                   header here; a header goes into the next version folder of each library (#947). -->
+              <exclude>src/main/resources/etc/vendor-libraries/popper/versions/1.0.0/**</exclude>
+              <!-- The node of each released version folder above, which is not edited either (D-CMS-138). -->
+              <exclude>src/main/resources/etc/vendor-libraries/popper/versions/1.0.0.json</exclude>
+            </excludes>
+          </configuration>
+        </plugin>
+      </plugins>
+    </pluginManagement>
     <resources>
       <resource>
         <directory>src/main/resources</directory>

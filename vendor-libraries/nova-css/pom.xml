@@ -30,7 +30,7 @@
 
   <groupId>io.kestros.samples</groupId>
   <artifactId>nova-css-library</artifactId>
-  <version>0.0.1-SNAPSHOT</version>
+  <version>0.0.2-SNAPSHOT</version>
 
   <name>Nova CSS UI Library</name>
   <description>Nova CSS vendor library with 3 versioned releases demonstrating the Kestros versioning/inheritance system</description>
@@ -51,6 +51,26 @@
   </dependencies>
 
   <build>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <groupId>org.apache.rat</groupId>
+          <artifactId>apache-rat-plugin</artifactId>
+          <configuration>
+            <excludes combine.children="append">
+              <!-- Released version folders are never edited (D-CMS-138), so they get no licence
+                   header here; a header goes into the next version folder of each library (#947). -->
+              <exclude>src/content/jcr_root/apps/kestros/commons/components/**/nova-css-lib/0.1.0/**</exclude>
+              <exclude>src/content/jcr_root/apps/kestros/commons/components/**/nova-css-lib/0.2.0/**</exclude>
+              <exclude>src/content/jcr_root/apps/kestros/commons/components/**/nova-css-lib/0.3.0/**</exclude>
+              <exclude>src/content/jcr_root/etc/vendor-libraries/nova-css/versions/0.1.0/**</exclude>
+              <exclude>src/content/jcr_root/etc/vendor-libraries/nova-css/versions/0.2.0/**</exclude>
+              <exclude>src/content/jcr_root/etc/vendor-libraries/nova-css/versions/0.3.0/**</exclude>
+            </excludes>
+          </configuration>
+        </plugin>
+      </plugins>
+    </pluginManagement>
     <plugins>
       <plugin>
         <groupId>org.apache.jackrabbit</groupId>

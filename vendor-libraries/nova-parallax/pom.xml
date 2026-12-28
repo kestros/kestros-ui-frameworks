@@ -30,7 +30,7 @@
 
   <groupId>io.kestros.vendor-libraries</groupId>
   <artifactId>kestros-nova-parallax</artifactId>
-  <version>1.0.0-SNAPSHOT</version>
+  <version>1.0.1-SNAPSHOT</version>
 
   <name>Kestros Nova Parallax</name>
   <description>Accessibility-aware scroll-driven parallax library. IntersectionObserver-gated, respects prefers-reduced-motion, opts out on touch + narrow viewports.</description>
@@ -59,6 +59,21 @@
   </dependencies>
 
   <build>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <groupId>org.apache.rat</groupId>
+          <artifactId>apache-rat-plugin</artifactId>
+          <configuration>
+            <excludes combine.children="append">
+              <!-- Released version folders are never edited (D-CMS-138), so they get no licence
+                   header here; a header goes into the next version folder of each library (#947). -->
+              <exclude>src/content/jcr_root/etc/vendor-libraries/nova-parallax/versions/0.1.0/**</exclude>
+            </excludes>
+          </configuration>
+        </plugin>
+      </plugins>
+    </pluginManagement>
     <sourceDirectory>src/main/java</sourceDirectory>
     <testSourceDirectory>src/test/java</testSourceDirectory>
     <resources>
