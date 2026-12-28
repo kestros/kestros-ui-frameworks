@@ -3,6 +3,6 @@
 <div class="${accordionPanel.inlineVariations}">
     <div class="title is-5">${accordionPanel.title}</div>
     <div>
-        <sly data-sly-call="${includes.contentArea}"/>
+        <sly data-sly-call="${includes.contentArea @ component=accordionPanel}"/>
     </div>
 </div>
