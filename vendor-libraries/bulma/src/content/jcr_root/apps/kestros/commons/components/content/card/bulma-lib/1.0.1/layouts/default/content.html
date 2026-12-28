@@ -6,7 +6,7 @@
         </figure>
     </div>
     <div class="card-content">
-        <p data-sly-test="${card.titleElement}" class="title">${card.titleElement.headingText}</p>
+        <p data-sly-test="${card.titleElement}" data-sly-element="${card.titleElement.headingType}" class="title">${card.titleElement.headingText}</p>
         <p data-sly-test="${card.description}" class="subtitle">${card.description}</p>
     </div>
 </div>
