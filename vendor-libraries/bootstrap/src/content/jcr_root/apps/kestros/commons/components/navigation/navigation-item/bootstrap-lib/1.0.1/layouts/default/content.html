@@ -1,0 +1,9 @@
+<sly data-sly-use.navItem="${'io.kestros.cms.components.basic.core.navigation.nav.NavigationItemDataSourceComponent'}"/>
+<li class="nav-item ${navItem.inlineVariations}">
+    <a class="nav-link${navItem.active ? ' active' : ''}" href="${navItem.href}"
+       data-sly-attribute.aria-current="${navItem.active ? 'page' : ''}">${navItem.text}</a>
+    <ul data-sly-test="${navItem.navigationItems}" class="nav flex-column ms-3"
+        data-sly-list.child="${navItem.navigationItemLinks}">
+        <sly data-sly-resource="${child}"/>
+    </ul>
+</li>
