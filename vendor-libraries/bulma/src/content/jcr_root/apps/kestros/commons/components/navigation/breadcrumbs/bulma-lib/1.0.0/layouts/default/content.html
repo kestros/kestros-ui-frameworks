@@ -1,8 +1,8 @@
-<sly data-sly-use.breadcrumbs="${'io.kestros.cms.components.basic.core.navigation.breadcrumbs.BreadCrumbsDataSourceComponent'}"/>
+<sly data-sly-use.breadcrumbs="${'io.kestros.cms.components.basic.core.navigation.breadcrumbs.BreadcrumbsDataSourceComponent'}"/>
 <nav class="breadcrumb ${breadcrumbs.inlineVariations}" aria-label="breadcrumbs">
     <ul>
-        <li data-sly-repeat.crumb="${breadcrumbs.linkElements}" class="${crumb.lastItem ? 'is-active' : ''}">
-            <a href="${crumb.href}" data-sly-attribute.aria-current="${crumb.lastItem ? 'page' : ''}">${crumb.text}</a>
-        </li>
+        <sly data-sly-list.crumb="${breadcrumbs.links}">
+            <sly data-sly-resource="${crumb}"/>
+        </sly>
     </ul>
 </nav>

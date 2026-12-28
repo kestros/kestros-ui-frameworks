@@ -6,15 +6,12 @@
           jcr:description=""
           mutuallyExclusive="{Boolean}true">
     <rounded jcr:primaryType="kes:ComponentVariation"
-             jcr:title="Rounded corners"
-             jcr:description="Softens the corners of the image."
+             jcr:title="Rounded"
              inline="true"/>
     <rounded-circle jcr:primaryType="kes:ComponentVariation"
                     jcr:title="Circle"
-                    jcr:description="Crops the image to a circle; best with square images."
                     inline="true"/>
     <img-thumbnail jcr:primaryType="kes:ComponentVariation"
-                   jcr:title="Framed thumbnail"
-                   jcr:description="Adds a thin border and rounded frame."
+                   jcr:title="Thumbnail"
                    inline="true"/>
 </jcr:root>

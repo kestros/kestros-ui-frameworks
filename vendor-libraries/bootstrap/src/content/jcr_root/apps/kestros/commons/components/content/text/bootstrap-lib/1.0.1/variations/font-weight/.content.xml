@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Font weight"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}true">
+    <fw-bold jcr:primaryType="kes:ComponentVariation"
+             jcr:title="Bold"
+             jcr:description="Heavy text, for emphasis."
+             inline="true"/>
+    <fw-bolder jcr:primaryType="kes:ComponentVariation"
+               jcr:title="One step bolder"
+               jcr:description="Bolder than the text around it."
+               inline="true"/>
+    <fw-semibold jcr:primaryType="kes:ComponentVariation"
+                 jcr:title="Semi-bold"
+                 jcr:description="Between normal and bold."
+                 inline="true"/>
+    <fw-medium jcr:primaryType="kes:ComponentVariation"
+               jcr:title="Medium weight"
+               jcr:description="Slightly heavier than normal text."
+               inline="true"/>
+    <fw-normal jcr:primaryType="kes:ComponentVariation"
+               jcr:title="Normal weight"
+               jcr:description="Regular text weight; undoes bold."
+               inline="true"/>
+    <fw-light jcr:primaryType="kes:ComponentVariation"
+              jcr:title="Light"
+              jcr:description="Thin text."
+              inline="true"/>
+    <fw-lighter jcr:primaryType="kes:ComponentVariation"
+                jcr:title="One step lighter"
+                jcr:description="Lighter than the text around it."
+                inline="true"/>
+</jcr:root>
