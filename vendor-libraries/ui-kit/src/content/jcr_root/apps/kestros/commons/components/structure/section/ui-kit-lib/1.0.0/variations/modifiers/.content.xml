@@ -6,9 +6,6 @@
           jcr:description=""
           mutuallyExclusive="false">
 
-    <uk-section-overlap jcr:primaryType="kes:ComponentVariation"
-                        jcr:title="Section Overlap"
-                        inline="true"/>
     <uk-preserve-color jcr:primaryType="kes:ComponentVariation"
                        jcr:title="Preserve Color"
                        inline="true"/>
