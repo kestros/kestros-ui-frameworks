@@ -1,0 +1,7 @@
+<sly data-sly-use.navItem="${'io.kestros.cms.components.basic.core.navigation.nav.NavigationItemDataSourceComponent'}"/>
+<li class="${navItem.inlineVariations}"><a href="${navItem.href}">${navItem.text}</a>
+    <ul data-sly-test="${navItem.navigationItemLinks}"
+        data-sly-list.subItem="${navItem.navigationItemLinks}">
+        <sly data-sly-resource="${subItem}"/>
+    </ul>
+</li>
