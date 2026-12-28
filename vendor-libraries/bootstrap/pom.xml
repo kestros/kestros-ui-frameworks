@@ -13,7 +13,7 @@
 
     <groupId>io.kestros.vendor-libraries</groupId>
     <artifactId>bootstrap-library</artifactId>
-    <version>0.1.5-SNAPSHOT</version>
+    <version>0.1.8-SNAPSHOT</version>
     <name>Bootstrap UI Library</name>
     <packaging>bundle</packaging>
 
@@ -64,6 +64,7 @@
                     </execution>
                 </executions>
                 <configuration>
+                    <sourceDirectory>${project.basedir}/src/content/jcr_root</sourceDirectory>
                     <failOnWarnings>true</failOnWarnings>
                 </configuration>
             </plugin>

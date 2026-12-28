@@ -13,7 +13,7 @@
 
     <groupId>io.kestros.vendor-libraries</groupId>
     <artifactId>kestros-bulma</artifactId>
-    <version>0.0.2-SNAPSHOT</version>
+    <version>0.0.3-SNAPSHOT</version>
     <name>Kestros Bulma</name>
     <packaging>bundle</packaging>
 
@@ -64,6 +64,7 @@
                     </execution>
                 </executions>
                 <configuration>
+                    <sourceDirectory>${project.basedir}/src/content/jcr_root</sourceDirectory>
                     <failOnWarnings>true</failOnWarnings>
                 </configuration>
             </plugin>
