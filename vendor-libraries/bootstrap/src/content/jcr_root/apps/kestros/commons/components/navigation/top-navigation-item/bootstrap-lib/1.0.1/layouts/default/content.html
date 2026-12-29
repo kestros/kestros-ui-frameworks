@@ -7,7 +7,10 @@
        data-sly-attribute.data-bs-auto-close="${hasChildren ? 'outside' : ''}"
        data-sly-attribute.aria-expanded="${hasChildren ? 'false' : ''}"
        data-sly-attribute.aria-current="${topNavItem.active ? 'page' : ''}">${topNavItem.text}</a>
+    <!--/* Sub-items are nav-links, so they would keep the bar's own link colour, which on a dark bar is
+           white on the menu's white. The menu gives them its own link colours instead. */-->
     <ul data-sly-test="${hasChildren}" class="dropdown-menu"
+        style="--bs-nav-link-color: var(--bs-dropdown-link-color); --bs-nav-link-hover-color: var(--bs-dropdown-link-hover-color); --bs-navbar-active-color: var(--bs-dropdown-link-color)"
         data-sly-list.child="${topNavItem.navigationItemLinks}">
         <sly data-sly-resource="${child}"/>
     </ul>
