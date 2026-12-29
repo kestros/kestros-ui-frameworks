@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Flex layout"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}false">
+    <align-items-start jcr:primaryType="kes:ComponentVariation"
+                       jcr:title="Line up at the top"
+                       jcr:description="Columns line up along their top edge."
+                       inline="true"/>
+    <align-items-center jcr:primaryType="kes:ComponentVariation"
+                        jcr:title="Center vertically"
+                        jcr:description="Columns are centered top to bottom."
+                        inline="true"/>
+    <align-items-end jcr:primaryType="kes:ComponentVariation"
+                     jcr:title="Line up at the bottom"
+                     jcr:description="Columns line up along their bottom edge."
+                     inline="true"/>
+    <align-items-md-stretch jcr:primaryType="kes:ComponentVariation"
+                           jcr:title="Equal heights from tablet width"
+                           jcr:description="Columns stretch to the tallest one from 768px wide."
+                           inline="true"/>
+    <flex-nowrap jcr:primaryType="kes:ComponentVariation"
+                jcr:title="Keep on one line"
+                jcr:description="Columns never wrap to a new line."
+                inline="true"/>
+    <justify-content-between jcr:primaryType="kes:ComponentVariation"
+                            jcr:title="Spread out"
+                            jcr:description="Columns spread to the edges with the space between them."
+                            inline="true"/>
+</jcr:root>

@@ -29,4 +29,12 @@
           jcr:title="Normal-size text"
           jcr:description="The same size as body text (1rem)."
           inline="true"/>
+    <lead jcr:primaryType="kes:ComponentVariation"
+          jcr:title="Lead paragraph"
+          jcr:description="Larger, lighter text for an opening paragraph."
+          inline="true"/>
+    <small jcr:primaryType="kes:ComponentVariation"
+          jcr:title="Small"
+          jcr:description="Smaller text, 0.875em."
+          inline="true"/>
 </jcr:root>
