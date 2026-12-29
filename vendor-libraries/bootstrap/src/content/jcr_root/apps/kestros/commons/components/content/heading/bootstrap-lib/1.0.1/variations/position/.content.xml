@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Position"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}true">
+    <float-md-start jcr:primaryType="kes:ComponentVariation"
+                   jcr:title="Float left from tablet"
+                   jcr:description="Floats to the left from 768px wide, with content flowing beside it."
+                   inline="true"/>
+    <float-md-end jcr:primaryType="kes:ComponentVariation"
+                 jcr:title="Float right from tablet"
+                 jcr:description="Floats to the right from 768px wide, with content flowing beside it."
+                 inline="true"/>
+</jcr:root>
