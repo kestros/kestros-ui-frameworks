@@ -11,4 +11,9 @@
     <uk-section-secondary jcr:primaryType="kes:ComponentVariation"
                      jcr:title="Secondary"
                      inline="true"/>
+    <uk-section-muted jcr:primaryType="kes:ComponentVariation"
+                     jcr:title="Muted"
+                     inline="true"/>
+
+
 </jcr:root>
