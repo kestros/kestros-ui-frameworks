@@ -37,4 +37,16 @@
                jcr:title="Dark"
                jcr:description="Link in near black."
                inline="true"/>
+    <link-body-emphasis jcr:primaryType="kes:ComponentVariation"
+                        jcr:title="Body text color"
+                        jcr:description="The page's strong text color instead of the link color."
+                        inline="true"/>
+    <text-body-emphasis jcr:primaryType="kes:ComponentVariation"
+                       jcr:title="Strong text"
+                       jcr:description="The darkest body text colour."
+                       inline="true"/>
+    <text-white jcr:primaryType="kes:ComponentVariation"
+               jcr:title="White"
+               jcr:description="White text, for dark backgrounds."
+               inline="true"/>
 </jcr:root>
