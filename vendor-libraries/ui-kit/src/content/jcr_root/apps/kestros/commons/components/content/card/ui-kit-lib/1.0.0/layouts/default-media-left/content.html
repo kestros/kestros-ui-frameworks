@@ -2,10 +2,10 @@
 
 
 <div class="uk-card ${card.inlineVariations} ">
-    <div class="uk-card-body uk-grid-collapse uk-child-width-1-2@s"
+    <div class="uk-card-body uk-grid-collapse uk-child-width-expand@s"
          uk-grid>
-        <div class="uk-card-media-left uk-cover-container">
-            <sly data-sly-test="${card.image}" data-sly-resource="${card.image}"/>
+        <div data-sly-test="${card.image}" class="uk-card-media-left uk-cover-container">
+            <sly data-sly-resource="${card.image}"/>
         </div>
         <div>
             <div class="uk-card-body">
@@ -13,8 +13,8 @@
                 <p data-sly-test="${card.description}">
                     ${card.description}
                 </p>
+                <sly data-sly-test="${card.buttonGroup}" data-sly-resource="${card.buttonGroup}"/>
             </div>
         </div>
     </div>
-    <sly data-sly-test="${card.buttonGroup}" data-sly-resource="${card.buttonGroup}"/>
 </div>

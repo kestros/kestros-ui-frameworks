@@ -23,10 +23,10 @@
    title="${card.primaryButton.title}"
    class="uk-card ${card.inlineVariations} uk-display-block"
    style="text-decoration: none; color: inherit;">
-    <div class="uk-card-body uk-grid-collapse uk-child-width-1-2@s uk-flex uk-flex-row-reverse"
+    <div class="uk-card-body uk-grid-collapse uk-child-width-expand@s uk-flex uk-flex-row-reverse"
          uk-grid>
-        <div class="uk-card-media-right uk-cover-container">
-            <sly data-sly-test="${card.image}" data-sly-resource="${card.image}"/>
+        <div data-sly-test="${card.image}" class="uk-card-media-right uk-cover-container">
+            <sly data-sly-resource="${card.image}"/>
         </div>
         <div>
             <div class="uk-card-body">
