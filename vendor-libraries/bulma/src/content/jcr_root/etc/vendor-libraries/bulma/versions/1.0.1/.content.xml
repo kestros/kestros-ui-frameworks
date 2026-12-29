@@ -5,5 +5,6 @@
           jcr:primaryType="kes:VendorLibrary"
           jcr:title="Bulma 1.0.1 (Bulma CSS 1.0.4)"
           jcr:description=""
+          documentationUrl="https://bulma.io/documentation/"
           kes:libraryCode="bulma-lib"
 />
