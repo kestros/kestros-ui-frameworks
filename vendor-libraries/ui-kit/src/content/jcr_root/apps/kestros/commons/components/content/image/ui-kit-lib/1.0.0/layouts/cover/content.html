@@ -18,6 +18,8 @@
 
 <sly data-sly-use.image="${'io.kestros.cms.components.basic.core.content.image.ImageDataSourceComponent'}"/>
 
-<div class="uk-cover-container">
-    <img class="${image.inlineVariations}" src="${image.imagePath}" alt="${image.altText}" uk-cover/>
+<div data-sly-test="${image.imagePath}" class="uk-overflow-hidden ${image.inlineVariations}">
+    <div class="uk-cover-container uk-height-medium">
+        <img src="${image.imagePath}" alt="${image.altText}" uk-cover/>
+    </div>
 </div>

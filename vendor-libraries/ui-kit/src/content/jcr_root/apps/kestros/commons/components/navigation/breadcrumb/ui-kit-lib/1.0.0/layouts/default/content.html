@@ -19,5 +19,5 @@
 
 <li class="${crumb.inlineVariations}">
     <span data-sly-test="${crumb.lastItem}" aria-current="page">${crumb.text}</span>
-    <a data-sly-test="${!crumb.lastItem}" href="${crumb.href}" aria-label="${crumb.ariaLabel}">${crumb.text}</a>
+    <a data-sly-test="${crumb.text && !crumb.lastItem}" href="${crumb.href}" aria-label="${crumb.ariaLabel}">${crumb.text}</a>
 </li>

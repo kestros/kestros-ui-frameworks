@@ -34,5 +34,8 @@
   */-->
 <sly data-sly-use.navItem="${'io.kestros.cms.components.basic.core.navigation.nav.NavigationItemDataSourceComponent'}"/>
 <li class="${navItem.inlineVariations} ${navItem.active ? 'uk-active' : ''}">
-    <a href="${navItem.href}" aria-label="${navItem.ariaLabel}">${navItem.text}</a>
+    <a data-sly-test="${navItem.text}" href="${navItem.href}" aria-label="${navItem.ariaLabel}">${navItem.text}</a>
+    <ul data-sly-test="${navItem.navigationItems}" class="uk-nav-sub" data-sly-list.child="${navItem.navigationItemLinks}">
+        <sly data-sly-resource="${child}"/>
+    </ul>
 </li>

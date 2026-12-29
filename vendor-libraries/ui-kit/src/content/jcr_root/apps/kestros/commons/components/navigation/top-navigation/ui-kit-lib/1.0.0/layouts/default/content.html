@@ -17,20 +17,45 @@
   */-->
 <sly data-sly-use.topNav="${'io.kestros.cms.components.basic.core.navigation.topnav.TopNavigationDataSourceComponent'}"/>
 
-<nav class="uk-navbar-container ${topNav.inlineVariations}">
+<!--/* Primary and Secondary colour the bar themselves, so UIkit's own bar colour steps aside and the bar's text turns light. */-->
+<sly data-sly-test.onColor="${'uk-section-primary' in topNav.inlineVariations || 'uk-section-secondary' in topNav.inlineVariations}"/>
+<sly data-sly-test.hasBrand="${topNav.imageElement.imagePath || topNav.brandName}"/>
+<nav class="uk-navbar-container ${onColor ? 'uk-navbar-transparent uk-preserve-color uk-light' : ''} ${topNav.inlineVariations}">
     <div class="uk-container">
         <div uk-navbar>
             <div class="uk-navbar-left">
-                <ul class="uk-navbar-nav" data-sly-list.item="${topNav.navigationLinks}">
+                <ul class="uk-navbar-nav uk-visible@m" data-sly-list.item="${topNav.navigationLinks}">
                     <sly data-sly-resource="${item}"/>
                 </ul>
+                <a data-sly-test="${topNav.navigationLinks}" class="uk-navbar-toggle uk-hidden@m" href="#" aria-label="Toggle navigation" uk-navbar-toggle-icon
+                   uk-toggle="target: !nav [uk-offcanvas]"></a>
             </div>
-            <div class="uk-navbar-right">
-                <a href="" class="uk-navbar-item uk-logo" height="70">
-                    <sly data-sly-test="${topNav.image}" data-sly-resource="${topNav.image}"/>
+            <div data-sly-test="${hasBrand}" class="uk-navbar-right">
+                <a class="uk-navbar-item uk-logo" href="${properties.brandHref}">
+                    <sly data-sly-test="${topNav.imageElement.imagePath}" data-sly-resource="${topNav.image}"/>
                     ${topNav.brandName}
                 </a>
             </div>
+        </div>
+    </div>
+    <div data-sly-test="${topNav.navigationLinks}" uk-offcanvas>
+        <div class="uk-offcanvas-bar">
+            <button class="uk-offcanvas-close" type="button" uk-close></button>
+            <ul class="uk-nav uk-nav-default" data-sly-list.link="${topNav.navigationLinkElements}">
+                <li class="${link.active ? 'uk-active' : ''}">
+                    <a data-sly-test="${link.text}" href="${link.href}" aria-label="${link.ariaLabel}">${link.text}</a>
+                    <ul class="uk-nav-sub" data-sly-test="${link.navigationItems}" data-sly-list.child="${link.navigationItems}">
+                        <li class="${child.active ? 'uk-active' : ''}">
+                            <a data-sly-test="${child.text}" href="${child.href}" aria-label="${child.ariaLabel}">${child.text}</a>
+                            <ul data-sly-test="${child.navigationItems}" data-sly-list.grandchild="${child.navigationItems}">
+                                <li class="${grandchild.active ? 'uk-active' : ''}">
+                                    <a data-sly-test="${grandchild.text}" href="${grandchild.href}" aria-label="${grandchild.ariaLabel}">${grandchild.text}</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
         </div>
     </div>
 </nav>

@@ -17,7 +17,7 @@
   */-->
 <sly data-sly-use.image="${'io.kestros.cms.components.basic.core.content.image.ImageDataSourceComponent'}"/>
 
-<sly data-sly-test="${!image.caption}">
+<sly data-sly-test="${image.imagePath && !image.caption}">
     <sly data-sly-test="${!image.href}">
         <img class="${image.inlineVariations}" src="${image.imagePath}" alt="${image.altText}"/>
     </sly>
@@ -28,7 +28,7 @@
     </sly>
 </sly>
 
-<sly data-sly-test="${image.caption}">
+<sly data-sly-test="${image.imagePath && image.caption}">
     <figure>
         <sly data-sly-test="${!image.href}">
             <img class="${image.inlineVariations}" src="${image.imagePath}" alt="${image.altText}" role="${image.role}"/>

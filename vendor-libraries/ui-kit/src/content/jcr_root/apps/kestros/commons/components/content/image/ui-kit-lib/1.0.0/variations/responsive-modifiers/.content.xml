@@ -6,10 +6,10 @@
           jcr:description=""
           mutuallyExclusive="true">
     <uk-responsive-width jcr:primaryType="kes:ComponentVariation"
-                   jcr:title="Responseive Width"
+                   jcr:title="Responsive Width"
                    inline="true"/>
     <uk-responsive-height jcr:primaryType="kes:ComponentVariation"
-                    jcr:title="Responseive Height"
+                    jcr:title="Responsive Height"
                     inline="true"/>
     <uk-preserve-width jcr:primaryType="kes:ComponentVariation"
                     jcr:title="Preserve Width"
