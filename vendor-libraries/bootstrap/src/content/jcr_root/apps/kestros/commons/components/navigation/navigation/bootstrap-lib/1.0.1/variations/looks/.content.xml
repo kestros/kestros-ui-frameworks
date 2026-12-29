@@ -4,7 +4,7 @@
           jcr:primaryType="kes:ComponentVariationGroup"
           jcr:title="Navigation look"
           jcr:description=""
-          mutuallyExclusive="{Boolean}false">
+          mutuallyExclusive="{Boolean}true">
     <nav-masthead jcr:primaryType="kes:ComponentVariation"
                  jcr:title="Cover masthead links"
                  jcr:description="Bold faded-white links with a white underline on the current page, for dark backgrounds."
