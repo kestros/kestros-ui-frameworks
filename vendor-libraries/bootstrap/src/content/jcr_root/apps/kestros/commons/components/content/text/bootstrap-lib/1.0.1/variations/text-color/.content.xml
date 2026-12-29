@@ -37,4 +37,12 @@
                         jcr:title="Faint"
                         jcr:description="Lighter still than muted text."
                         inline="true"/>
+    <text-primary-emphasis jcr:primaryType="kes:ComponentVariation"
+                          jcr:title="Strong primary"
+                          jcr:description="A dark shade of the primary colour."
+                          inline="true"/>
+    <text-success-emphasis jcr:primaryType="kes:ComponentVariation"
+                          jcr:title="Strong success"
+                          jcr:description="A dark shade of the success colour."
+                          inline="true"/>
 </jcr:root>

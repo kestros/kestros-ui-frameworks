@@ -37,4 +37,8 @@
                         jcr:title="Faint"
                         jcr:description="Lighter still than muted text."
                         inline="true"/>
+    <text-body-emphasis jcr:primaryType="kes:ComponentVariation"
+                       jcr:title="Strong text"
+                       jcr:description="The darkest body text colour."
+                       inline="true"/>
 </jcr:root>

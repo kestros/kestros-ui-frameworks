@@ -1,0 +1,20 @@
+<sly data-sly-use.card="${'io.kestros.cms.components.basic.core.content.card.CardDataSourceComponent'}"/>
+<!--/* A static card (no kes:datasource, or 'default') prints its title where its titleElement child
+       sits among the other children, so a category line can come before it. A page, asset or other
+       data source card has no titleElement child: its title comes first, as in the other layouts. */-->
+<sly data-sly-test.staticCard="${!properties['kes:datasource'] || properties['kes:datasource'] == 'default'}"/>
+<div class="card flex-md-row overflow-hidden ${card.inlineVariations}">
+    <div class="col p-4 d-flex flex-column position-static">
+        <h3 data-sly-test="${!staticCard && card.titleElement}" data-sly-element="${card.titleElement.headingType}" class="card-title mb-0 h3">${card.titleElement.headingText}</h3>
+        <sly data-sly-list.child="${resource.listChildren}">
+            <h3 data-sly-test="${staticCard && child.name == 'titleElement' && card.titleElement}" data-sly-element="${card.titleElement.headingType}" class="card-title mb-0 h3">${card.titleElement.headingText}</h3>
+            <sly data-sly-test="${child.name != 'titleElement' && child.name != 'imageElement' && child.name != 'buttonGroupElement'}"
+                 data-sly-resource="${child.name}"/>
+        </sly>
+        <p data-sly-test="${card.description}" class="card-text mb-auto">${card.description}</p>
+        <sly data-sly-test="${card.buttonGroup}" data-sly-resource="${card.buttonGroup}"/>
+    </div>
+    <div data-sly-test="${card.imageElement}" class="col-auto d-none d-lg-block">
+        <img src="${card.imageElement.imagePath}" alt="${card.imageElement.altText}" width="200" height="250" style="object-fit: cover;"/>
+    </div>
+</div>

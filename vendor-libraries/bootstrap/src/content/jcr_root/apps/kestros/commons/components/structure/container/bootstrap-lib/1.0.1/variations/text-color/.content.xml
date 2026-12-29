@@ -49,4 +49,12 @@
                 jcr:title="White"
                 jcr:description="White text, for dark backgrounds."
                 inline="true"/>
+    <text-body-emphasis jcr:primaryType="kes:ComponentVariation"
+                       jcr:title="Strong text"
+                       jcr:description="The darkest body text colour."
+                       inline="true"/>
+    <text-white-50 jcr:primaryType="kes:ComponentVariation"
+                  jcr:title="Faded white text"
+                  jcr:description="White text at half strength, for dark backgrounds."
+                  inline="true"/>
 </jcr:root>
