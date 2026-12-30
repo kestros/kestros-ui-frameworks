@@ -1,6 +1,8 @@
 <sly data-sly-use.videoEmbed="${'io.kestros.cms.components.basic.core.content.videoembed.VideoEmbedDataSourceComponent'}"/>
 
-<!--/* UIkit scales an embed only through uk-responsive on the iframe itself, which is the author's code. A wider one scrolls in here, not the page. */-->
-<div class="uk-overflow-auto ${videoEmbed.inlineVariations}">
-    ${videoEmbed.videoEmbedCode @ context='html'}
+<!--/* The embed code is an iframe the component builds and checks itself, and the 'html' context strips iframes.
+       The canvas holds the 16:9 height the iframe fills. */-->
+<div class="uk-position-relative ${videoEmbed.inlineVariations}">
+    <canvas class="uk-width-1-1" width="1600" height="900"></canvas>
+    <div class="uk-position-cover">${videoEmbed.videoEmbedCode @ context='unsafe'}</div>
 </div>
