@@ -4,10 +4,6 @@
         <h4 data-sly-element="${card.titleElement.headingType}" class="my-0 fw-normal h4">${card.titleElement.headingText}</h4>
     </div>
     <div class="card-body">
-        <sly data-sly-list.child="${resource.listChildren}">
-            <sly data-sly-test="${child.name != 'titleElement' && child.name != 'imageElement' && child.name != 'buttonGroupElement'}"
-                 data-sly-resource="${child.name}"/>
-        </sly>
         <p data-sly-test="${card.description}" class="card-text">${card.description}</p>
         <sly data-sly-test="${card.buttonGroup}" data-sly-resource="${card.buttonGroup}"/>
     </div>
