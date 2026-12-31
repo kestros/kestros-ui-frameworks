@@ -59,6 +59,6 @@
                   inline="true"/>
     <text-body-tertiary jcr:primaryType="kes:ComponentVariation"
                        jcr:title="Faint"
-                       jcr:description="The faint body text color."
+                       jcr:description="Lighter still than subdued text."
                        inline="true"/>
 </jcr:root>

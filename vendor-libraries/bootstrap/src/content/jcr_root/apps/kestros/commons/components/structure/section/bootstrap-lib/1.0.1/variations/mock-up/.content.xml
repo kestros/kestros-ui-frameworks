@@ -15,6 +15,6 @@
                      inline="true"/>
     <product-screen jcr:primaryType="kes:ComponentVariation"
                    jcr:title="Screen"
-                   jcr:description="300px tall. Pair with a background color and Centered."
+                   jcr:description="300px tall. Pair with a background color and Center."
                    inline="true"/>
 </jcr:root>

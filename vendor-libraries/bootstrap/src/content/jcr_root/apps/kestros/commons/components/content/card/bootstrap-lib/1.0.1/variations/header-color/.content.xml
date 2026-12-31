@@ -6,7 +6,7 @@
           jcr:description=""
           mutuallyExclusive="{Boolean}false">
     <card-header-primary jcr:primaryType="kes:ComponentVariation"
-                        jcr:title="Brand"
-                        jcr:description="White text on the brand color. For the With header layout."
+                        jcr:title="Primary"
+                        jcr:description="White text on the main brand color. For the With header layout."
                         inline="true"/>
 </jcr:root>

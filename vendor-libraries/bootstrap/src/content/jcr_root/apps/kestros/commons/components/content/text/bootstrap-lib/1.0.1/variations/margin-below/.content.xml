@@ -27,6 +27,6 @@
          inline="true"/>
     <mb-auto jcr:primaryType="kes:ComponentVariation"
             jcr:title="Margin below, fills the space"
-            jcr:description="Pushes what follows to the bottom."
+            jcr:description="Takes up spare height, pushing what follows to the bottom."
             inline="true"/>
 </jcr:root>

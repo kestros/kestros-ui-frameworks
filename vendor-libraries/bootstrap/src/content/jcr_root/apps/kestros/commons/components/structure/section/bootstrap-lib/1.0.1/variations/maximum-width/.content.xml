@@ -11,7 +11,7 @@
                      inline="true"/>
     <pricing-header jcr:primaryType="kes:ComponentVariation"
                    jcr:title="700px"
-                   jcr:description="Never wider than 700px. Pair with Centered."
+                   jcr:description="Never wider than 700px. Pair with Center."
                    inline="true"/>
     <cover-container jcr:primaryType="kes:ComponentVariation"
                     jcr:title="672px"

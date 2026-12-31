@@ -9,8 +9,4 @@
                         jcr:title="Stacked"
                         jcr:description="Stacks the buttons on top of each other."
                         inline="true"/>
-    <w-100 jcr:primaryType="kes:ComponentVariation"
-           jcr:title="Full width"
-           jcr:description="Stretches the buttons across the space they have."
-           inline="true"/>
 </jcr:root>
