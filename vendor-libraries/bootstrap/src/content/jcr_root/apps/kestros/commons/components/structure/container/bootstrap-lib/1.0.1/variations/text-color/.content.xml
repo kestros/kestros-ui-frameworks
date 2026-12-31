@@ -57,8 +57,4 @@
                   jcr:title="Faded white text"
                   jcr:description="White text at half strength, for dark backgrounds."
                   inline="true"/>
-    <text-body-tertiary jcr:primaryType="kes:ComponentVariation"
-                       jcr:title="Faint"
-                       jcr:description="Lighter still than subdued text."
-                       inline="true"/>
 </jcr:root>
