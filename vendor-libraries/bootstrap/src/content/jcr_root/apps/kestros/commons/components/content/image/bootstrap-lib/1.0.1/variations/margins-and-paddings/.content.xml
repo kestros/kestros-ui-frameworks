@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Margins and Paddings"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}false">
+    <mx-auto jcr:primaryType="kes:ComponentVariation"
+            jcr:title="Margin left and right, centers it"
+            jcr:description="Centered in its box; pair with Own line."
+            inline="true"/>
+</jcr:root>
