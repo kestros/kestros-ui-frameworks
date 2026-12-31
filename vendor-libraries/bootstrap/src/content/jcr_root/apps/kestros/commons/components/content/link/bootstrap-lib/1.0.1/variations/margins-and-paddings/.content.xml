@@ -11,6 +11,6 @@
          inline="true"/>
     <mb-1 jcr:primaryType="kes:ComponentVariation"
          jcr:title="Margin below, extra small"
-         jcr:description="0.25rem below."
+         jcr:description="Adds 0.25rem below."
          inline="true"/>
 </jcr:root>

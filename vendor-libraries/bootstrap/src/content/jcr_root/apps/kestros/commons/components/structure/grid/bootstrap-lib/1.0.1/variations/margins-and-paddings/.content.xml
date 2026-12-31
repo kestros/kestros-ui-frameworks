@@ -7,10 +7,10 @@
           mutuallyExclusive="{Boolean}true">
     <mb-2 jcr:primaryType="kes:ComponentVariation"
          jcr:title="Margin below, small"
-         jcr:description="0.5rem below the grid."
+         jcr:description="Adds 0.5rem below."
          inline="true"/>
     <mb-3 jcr:primaryType="kes:ComponentVariation"
          jcr:title="Margin below, medium"
-         jcr:description="1rem below the grid."
+         jcr:description="Adds 1rem below."
          inline="true"/>
 </jcr:root>

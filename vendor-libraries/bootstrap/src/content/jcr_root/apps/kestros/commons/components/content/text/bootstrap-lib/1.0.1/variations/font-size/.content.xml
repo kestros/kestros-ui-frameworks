@@ -19,7 +19,7 @@
           inline="true"/>
     <lead jcr:primaryType="kes:ComponentVariation"
           jcr:title="Intro paragraph"
-          jcr:description="Larger, lighter text for an opening paragraph."
+          jcr:description="Larger, lighter text for an introduction."
           inline="true"/>
     <fs-4 jcr:primaryType="kes:ComponentVariation"
           jcr:title="Medium-large"

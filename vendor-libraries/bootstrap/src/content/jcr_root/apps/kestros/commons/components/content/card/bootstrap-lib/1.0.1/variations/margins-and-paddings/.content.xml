@@ -7,7 +7,7 @@
           mutuallyExclusive="{Boolean}true">
     <mb-4 jcr:primaryType="kes:ComponentVariation"
           jcr:title="Margin below, large"
-          jcr:description="Adds 1.5rem below the card."
+          jcr:description="Adds 1.5rem below."
           inline="true"/>
     <mb-auto jcr:primaryType="kes:ComponentVariation"
             jcr:title="Margin below, fills the space"

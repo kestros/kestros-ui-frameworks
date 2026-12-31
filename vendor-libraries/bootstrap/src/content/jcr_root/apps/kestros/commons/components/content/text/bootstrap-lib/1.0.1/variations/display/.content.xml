@@ -7,7 +7,7 @@
           mutuallyExclusive="{Boolean}true">
     <d-inline-block jcr:primaryType="kes:ComponentVariation"
                    jcr:title="Inline"
-                   jcr:description="Only as wide as its text, so it can sit beside other items."
+                   jcr:description="Sits in the line but keeps its spacing above and below."
                    inline="true"/>
     <d-block jcr:primaryType="kes:ComponentVariation"
             jcr:title="Own line"

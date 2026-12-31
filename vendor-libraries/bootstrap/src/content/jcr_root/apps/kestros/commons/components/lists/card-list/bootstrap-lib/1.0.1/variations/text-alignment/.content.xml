@@ -7,14 +7,14 @@
           mutuallyExclusive="{Boolean}true">
     <text-start jcr:primaryType="kes:ComponentVariation"
                jcr:title="Left"
-               jcr:description="Aligns the text in every card to the left."
+               jcr:description="Lines the text up on the left."
                inline="true"/>
     <text-center jcr:primaryType="kes:ComponentVariation"
                 jcr:title="Center"
-                jcr:description="Centers the text in every card."
+                jcr:description="Centers the text."
                 inline="true"/>
     <text-end jcr:primaryType="kes:ComponentVariation"
              jcr:title="Right"
-             jcr:description="Aligns the text in every card to the right."
+             jcr:description="Lines the text up on the right."
              inline="true"/>
 </jcr:root>

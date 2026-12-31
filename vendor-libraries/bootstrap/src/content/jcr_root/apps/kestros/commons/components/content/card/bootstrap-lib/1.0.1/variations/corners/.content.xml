@@ -7,6 +7,6 @@
           mutuallyExclusive="{Boolean}true">
     <rounded-3 jcr:primaryType="kes:ComponentVariation"
               jcr:title="More rounded"
-              jcr:description="Larger corner rounding."
+              jcr:description="Rounds the corners more."
               inline="true"/>
 </jcr:root>

@@ -7,11 +7,11 @@
           mutuallyExclusive="{Boolean}false">
     <my-2 jcr:primaryType="kes:ComponentVariation"
          jcr:title="Margin above and below, small"
-         jcr:description="0.5rem above and below."
+         jcr:description="Adds 0.5rem above and below."
          inline="true"/>
     <mb-2 jcr:primaryType="kes:ComponentVariation"
          jcr:title="Margin below, small"
-         jcr:description="0.5rem below."
+         jcr:description="Adds 0.5rem below."
          inline="true"/>
     <me-2 jcr:primaryType="kes:ComponentVariation"
          jcr:title="Margin right, small"

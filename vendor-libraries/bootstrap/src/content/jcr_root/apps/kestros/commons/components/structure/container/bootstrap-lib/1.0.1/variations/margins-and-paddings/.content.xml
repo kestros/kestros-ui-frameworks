@@ -11,11 +11,11 @@
              inline="true"/>
     <mt-4 jcr:primaryType="kes:ComponentVariation"
          jcr:title="Margin above, large"
-         jcr:description="1.5rem above the box."
+         jcr:description="Adds 1.5rem above."
          inline="true"/>
     <mt-5 jcr:primaryType="kes:ComponentVariation"
          jcr:title="Margin above, extra large"
-         jcr:description="3rem above the box."
+         jcr:description="Adds 3rem above."
          inline="true"/>
     <mt-auto jcr:primaryType="kes:ComponentVariation"
             jcr:title="Margin above, fills the space"
@@ -23,11 +23,11 @@
             inline="true"/>
     <mb-2 jcr:primaryType="kes:ComponentVariation"
          jcr:title="Margin below, small"
-         jcr:description="0.5rem below the box."
+         jcr:description="Adds 0.5rem below."
          inline="true"/>
     <mb-3 jcr:primaryType="kes:ComponentVariation"
          jcr:title="Margin below, medium"
-         jcr:description="1rem below the box."
+         jcr:description="Adds 1rem below."
          inline="true"/>
     <mb-4 jcr:primaryType="kes:ComponentVariation"
           jcr:title="Margin below, large"
@@ -43,7 +43,7 @@
             inline="true"/>
     <my-3 jcr:primaryType="kes:ComponentVariation"
          jcr:title="Margin above and below, medium"
-         jcr:description="1rem above and below the box."
+         jcr:description="Adds 1rem above and below."
          inline="true"/>
     <my-4 jcr:primaryType="kes:ComponentVariation"
           jcr:title="Margin above and below, large"

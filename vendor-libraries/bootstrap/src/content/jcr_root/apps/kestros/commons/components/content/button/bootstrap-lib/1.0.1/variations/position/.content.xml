@@ -7,10 +7,10 @@
           mutuallyExclusive="{Boolean}true">
     <float-start jcr:primaryType="kes:ComponentVariation"
                 jcr:title="Float left"
-                jcr:description="Floats to the left of its box."
+                jcr:description="Floats to the left with other content flowing beside it."
                 inline="true"/>
     <float-end jcr:primaryType="kes:ComponentVariation"
               jcr:title="Float right"
-              jcr:description="Floats to the right of its box."
+              jcr:description="Floats to the right with other content flowing beside it."
               inline="true"/>
 </jcr:root>

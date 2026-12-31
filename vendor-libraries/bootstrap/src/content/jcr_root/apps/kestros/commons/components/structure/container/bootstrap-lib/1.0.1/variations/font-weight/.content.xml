@@ -7,6 +7,6 @@
           mutuallyExclusive="{Boolean}true">
     <fw-normal jcr:primaryType="kes:ComponentVariation"
               jcr:title="Normal"
-              jcr:description="Regular font weight."
+              jcr:description="Regular text weight; undoes bold."
               inline="true"/>
 </jcr:root>

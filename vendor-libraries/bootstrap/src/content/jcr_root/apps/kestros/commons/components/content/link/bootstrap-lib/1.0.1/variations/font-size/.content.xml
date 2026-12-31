@@ -7,6 +7,6 @@
           mutuallyExclusive="{Boolean}true">
     <fs-4 jcr:primaryType="kes:ComponentVariation"
          jcr:title="Medium-large"
-         jcr:description="Font size 1.5rem."
+         jcr:description="About 1.5rem."
          inline="true"/>
 </jcr:root>

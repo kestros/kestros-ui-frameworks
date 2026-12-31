@@ -7,7 +7,7 @@
           mutuallyExclusive="{Boolean}true">
     <text-start jcr:primaryType="kes:ComponentVariation"
                 jcr:title="Left"
-                jcr:description="Lines text up on the left."
+                jcr:description="Lines the text up on the left."
                 inline="true"/>
     <text-center jcr:primaryType="kes:ComponentVariation"
                  jcr:title="Center"
@@ -15,6 +15,6 @@
                  inline="true"/>
     <text-end jcr:primaryType="kes:ComponentVariation"
               jcr:title="Right"
-              jcr:description="Lines text up on the right."
+              jcr:description="Lines the text up on the right."
               inline="true"/>
 </jcr:root>

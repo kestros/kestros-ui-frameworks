@@ -11,7 +11,7 @@
           inline="true"/>
     <mb-2 jcr:primaryType="kes:ComponentVariation"
          jcr:title="Margin below, small"
-         jcr:description="0.5rem below."
+         jcr:description="Adds 0.5rem below."
          inline="true"/>
     <mb-3 jcr:primaryType="kes:ComponentVariation"
           jcr:title="Margin below, medium"
@@ -19,14 +19,14 @@
           inline="true"/>
     <mb-0 jcr:primaryType="kes:ComponentVariation"
           jcr:title="Margin below, none"
-          jcr:description="Removes the space under the paragraph."
+          jcr:description="Removes the space below."
           inline="true"/>
     <mb-1 jcr:primaryType="kes:ComponentVariation"
          jcr:title="Margin below, extra small"
-         jcr:description="0.25rem below."
+         jcr:description="Adds 0.25rem below."
          inline="true"/>
     <my-3 jcr:primaryType="kes:ComponentVariation"
          jcr:title="Margin above and below, medium"
-         jcr:description="1rem above and below."
+         jcr:description="Adds 1rem above and below."
          inline="true"/>
 </jcr:root>

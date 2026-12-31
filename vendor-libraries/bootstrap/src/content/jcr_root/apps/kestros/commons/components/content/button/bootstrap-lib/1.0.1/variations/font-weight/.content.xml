@@ -7,6 +7,6 @@
           mutuallyExclusive="{Boolean}true">
     <fw-bold jcr:primaryType="kes:ComponentVariation"
              jcr:title="Bold"
-             jcr:description="Heavier letters on the button."
+             jcr:description="Heavy text, for emphasis."
              inline="true"/>
 </jcr:root>
