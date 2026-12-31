@@ -6,7 +6,7 @@
           jcr:description=""
           mutuallyExclusive="{Boolean}true">
     <navbar-dark jcr:primaryType="kes:ComponentVariation"
-                 jcr:title="Light text"
+                 jcr:title="Light"
                  jcr:description="Light link text, for a dark background."
                  inline="true"/>
 </jcr:root>
