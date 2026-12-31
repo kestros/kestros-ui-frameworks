@@ -19,6 +19,12 @@
     height: 100%;
 }
 
+/* Video */
+.nova-video {
+    max-width: 100%;
+    height: auto;
+}
+
 /* Link */
 .nova-link {
     color: var(--nova-accent);
