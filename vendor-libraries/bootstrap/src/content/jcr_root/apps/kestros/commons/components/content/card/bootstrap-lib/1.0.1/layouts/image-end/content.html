@@ -3,7 +3,9 @@
     <div class="col p-4 d-flex flex-column position-static">
         <h3 data-sly-test="${card.titleElement}" data-sly-element="${card.titleElement.headingType}" class="card-title mb-0 h3">${card.titleElement.headingText}</h3>
         <p data-sly-test="${card.description}" class="card-text mb-auto">${card.description}</p>
-        <sly data-sly-test="${card.buttonGroup}" data-sly-resource="${card.buttonGroup}"/>
+        <div data-sly-test="${card.buttonGroup}">
+            <sly data-sly-resource="${card.buttonGroup}"/>
+        </div>
     </div>
     <div data-sly-test="${card.imageElement}" class="col-auto d-none d-lg-block">
         <img src="${card.imageElement.imagePath}" alt="${card.imageElement.altText}" width="200" height="250" style="object-fit: cover;"/>
