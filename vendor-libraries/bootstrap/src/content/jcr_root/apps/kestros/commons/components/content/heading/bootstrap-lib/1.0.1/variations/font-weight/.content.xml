@@ -6,15 +6,15 @@
           jcr:description=""
           mutuallyExclusive="{Boolean}true">
     <fw-light jcr:primaryType="kes:ComponentVariation"
-              jcr:title="Light weight"
-              jcr:description="Thinner letters than normal."
+              jcr:title="Light"
+              jcr:description="Thin text."
               inline="true"/>
     <fw-normal jcr:primaryType="kes:ComponentVariation"
-               jcr:title="Normal weight"
-               jcr:description="Regular letters, not bold."
+               jcr:title="Normal"
+               jcr:description="Regular text weight; undoes bold."
                inline="true"/>
     <fw-bold jcr:primaryType="kes:ComponentVariation"
              jcr:title="Bold"
-             jcr:description="Heavier letters."
+             jcr:description="Heavy text, for emphasis."
              inline="true"/>
 </jcr:root>

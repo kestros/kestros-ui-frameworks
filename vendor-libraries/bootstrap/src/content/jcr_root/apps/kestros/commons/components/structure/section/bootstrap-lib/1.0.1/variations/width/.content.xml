@@ -5,24 +5,8 @@
           jcr:title="Width"
           jcr:description=""
           mutuallyExclusive="{Boolean}false">
-    <mx-auto jcr:primaryType="kes:ComponentVariation"
-             jcr:title="Centered box"
-             jcr:description="Centers the box itself in the space it has."
-             inline="true"/>
-    <col-md-6 jcr:primaryType="kes:ComponentVariation"
-             jcr:title="Half width from tablet"
-             jcr:description="Half the available width from 768px wide."
-             inline="true"/>
-    <col-md-8 jcr:primaryType="kes:ComponentVariation"
-             jcr:title="Two-thirds width from tablet"
-             jcr:description="Two-thirds of the available width from 768px wide."
-             inline="true"/>
-    <col-lg-6 jcr:primaryType="kes:ComponentVariation"
-             jcr:title="Half width from wide screens"
-             jcr:description="Half the available width from 992px wide."
-             inline="true"/>
     <w-100 jcr:primaryType="kes:ComponentVariation"
-          jcr:title="Full width"
+          jcr:title="Full"
           jcr:description="Fills the available width."
           inline="true"/>
 </jcr:root>
