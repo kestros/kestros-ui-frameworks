@@ -1,6 +1,6 @@
 <sly data-sly-use.topNav="${'io.kestros.cms.components.basic.core.navigation.topnav.TopNavigationDataSourceComponent'}"/>
 <header class="d-flex flex-column flex-md-row align-items-center ${topNav.inlineVariations}">
-    <a class="d-flex align-items-center link-body-emphasis text-decoration-none" href="${topNav.brandHref || '#'}">
+    <a class="d-flex align-items-center link-body-emphasis text-decoration-none" href="${properties.brandHref || '#'}">
         <sly data-sly-test="${topNav.image}" data-sly-resource="${topNav.image}"/>
         <span class="fs-4">${topNav.brandName}</span>
     </a>
