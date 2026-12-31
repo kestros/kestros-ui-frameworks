@@ -17,12 +17,4 @@
               jcr:title="Centered columns"
               jcr:description="Centers the text in grid columns and adds space under each."
               inline="true"/>
-    <blog-post jcr:primaryType="kes:ComponentVariation"
-              jcr:title="Blog post"
-              jcr:description="4rem of space below."
-              inline="true"/>
-    <blog-pagination jcr:primaryType="kes:ComponentVariation"
-                    jcr:title="Older and newer buttons"
-                    jcr:description="4rem of space below."
-                    inline="true"/>
 </jcr:root>
