@@ -108,6 +108,10 @@
   color: #333;
   text-shadow: none;
 }
+/* gap, not a margin between items: in the editor each item sits in a wrapper of its own. */
+.nav-masthead {
+  gap: 1rem;
+}
 .nav-masthead .nav-link {
   padding: .25rem 0;
   font-weight: 700;
@@ -117,9 +121,6 @@
 .nav-masthead .nav-link:hover,
 .nav-masthead .nav-link:focus {
   border-bottom-color: rgba(255, 255, 255, .25);
-}
-.nav-masthead .nav-item + .nav-item {
-  margin-left: 1rem;
 }
 .nav-masthead .active {
   color: #fff;
@@ -155,14 +156,6 @@
 .img-140 {
   width: 140px;
   height: 140px;
-}
-.featurette-divider {
-  margin-top: 5rem;
-  margin-bottom: 5rem;
-  color: inherit;
-  border: 0;
-  border-top: var(--bs-border-width) solid;
-  opacity: .25;
 }
 .featurette-heading {
   letter-spacing: -.05rem;
@@ -225,8 +218,4 @@
 }
 .blog-post {
   margin-bottom: 4rem;
-}
-.blog-post-meta {
-  margin-bottom: 1.25rem;
-  color: #727272;
 }

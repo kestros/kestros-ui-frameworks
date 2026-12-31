@@ -37,10 +37,6 @@
                     jcr:title="Clip overflow"
                     jcr:description="Hides anything that sticks out of the box."
                     inline="true"/>
-    <featurette-divider jcr:primaryType="kes:ComponentVariation"
-                       jcr:title="Divider with wide spacing"
-                       jcr:description="A thin divider with 5rem of space above and below."
-                       inline="true"/>
     <nav-scroller jcr:primaryType="kes:ComponentVariation"
                  jcr:title="Scroll sideways"
                  jcr:description="Keeps links on one row that scrolls sideways when it does not fit."
