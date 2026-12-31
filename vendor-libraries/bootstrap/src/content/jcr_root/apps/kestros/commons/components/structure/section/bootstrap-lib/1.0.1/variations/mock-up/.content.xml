@@ -6,15 +6,15 @@
           jcr:description=""
           mutuallyExclusive="{Boolean}true">
     <product-device jcr:primaryType="kes:ComponentVariation"
-                   jcr:title="Device mock-up, dark"
-                   jcr:description="A tilted dark phone shape at the lower right; needs Anchor for placed items on the box around it."
+                   jcr:title="Dark phone"
+                   jcr:description="Tilted, at the lower right. The box around it needs Anchor for placed items."
                    inline="true"/>
     <product-device-2 jcr:primaryType="kes:ComponentVariation"
-                     jcr:title="Device mock-up, light"
-                     jcr:description="A tilted light phone shape at the upper left; needs Anchor for placed items on the box around it."
+                     jcr:title="Light phone"
+                     jcr:description="Tilted, at the upper left. The box around it needs Anchor for placed items."
                      inline="true"/>
     <product-screen jcr:primaryType="kes:ComponentVariation"
-                   jcr:title="Screen mock-up"
-                   jcr:description="A 300px tall screen shape, 80% wide with rounded top corners; pair with a background colour and Centered."
+                   jcr:title="Screen"
+                   jcr:description="300px tall with rounded top corners. Pair with a background color and Centered."
                    inline="true"/>
 </jcr:root>

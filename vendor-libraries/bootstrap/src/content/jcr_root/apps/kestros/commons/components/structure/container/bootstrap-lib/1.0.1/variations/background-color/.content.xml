@@ -65,4 +65,8 @@
                   jcr:title="Dark background, readable text"
                   jcr:description="Near black, with readable text."
                   inline="true"/>
+    <bg-fade-top jcr:primaryType="kes:ComponentVariation"
+                jcr:title="Gray fade at the top"
+                jcr:description="Light gray that fades out over the first 100px."
+                inline="true"/>
 </jcr:root>

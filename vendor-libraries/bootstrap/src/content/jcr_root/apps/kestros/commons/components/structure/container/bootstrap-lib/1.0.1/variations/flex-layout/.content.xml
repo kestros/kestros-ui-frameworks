@@ -42,7 +42,7 @@
             jcr:description="Sits at the bottom of a column of items."
             inline="true"/>
     <flex-md-equal jcr:primaryType="kes:ComponentVariation"
-                  jcr:title="Equal widths from tablet"
-                  jcr:description="Items placed side by side share the width evenly from 768px wide."
+                  jcr:title="Equal"
+                  jcr:description="Side by side, all the same width, from 768px wide."
                   inline="true"/>
 </jcr:root>

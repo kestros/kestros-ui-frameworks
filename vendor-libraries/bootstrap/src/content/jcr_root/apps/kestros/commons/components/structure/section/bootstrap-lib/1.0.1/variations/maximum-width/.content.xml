@@ -6,15 +6,15 @@
           jcr:description=""
           mutuallyExclusive="{Boolean}true">
     <container-narrow jcr:primaryType="kes:ComponentVariation"
-                     jcr:title="Narrow page width (960px)"
-                     jcr:description="Caps the containers directly inside at 960px wide, as on the pricing and product examples."
+                     jcr:title="960px"
+                     jcr:description="The containers directly inside are never wider than 960px."
                      inline="true"/>
     <pricing-header jcr:primaryType="kes:ComponentVariation"
-                   jcr:title="Narrow intro (700px)"
-                   jcr:description="Caps the width at 700px for an intro block; pair with Centered."
+                   jcr:title="700px"
+                   jcr:description="Never wider than 700px. Pair with Centered."
                    inline="true"/>
     <cover-container jcr:primaryType="kes:ComponentVariation"
-                    jcr:title="Cover column (42em)"
-                    jcr:description="Caps the width at 42em, the cover example’s centered column."
+                    jcr:title="42em"
+                    jcr:description="Never wider than 42em, about 670px."
                     inline="true"/>
 </jcr:root>

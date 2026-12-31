@@ -29,4 +29,12 @@
                 jcr:title="Centered"
                 jcr:description="Centers the link on its own line; pair with Own line."
                 inline="true"/>
+    <blog-header-logo jcr:primaryType="kes:ComponentVariation"
+                     jcr:title="Extra large serif"
+                     jcr:description="2.25rem Playfair Display."
+                     inline="true"/>
+    <icon-link jcr:primaryType="kes:ComponentVariation"
+              jcr:title="Soft"
+              jcr:description="A lighter underline, set a little lower."
+              inline="true"/>
 </jcr:root>

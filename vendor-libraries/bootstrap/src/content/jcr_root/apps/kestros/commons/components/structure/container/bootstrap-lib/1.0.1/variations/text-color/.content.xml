@@ -58,7 +58,7 @@
                   jcr:description="White text at half strength, for dark backgrounds."
                   inline="true"/>
     <text-body-tertiary jcr:primaryType="kes:ComponentVariation"
-                       jcr:title="Faint text"
-                       jcr:description="Text in the faint body colour."
+                       jcr:title="Faint"
+                       jcr:description="The faint body text color."
                        inline="true"/>
 </jcr:root>

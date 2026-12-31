@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Blog and landing pages"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}false">
+    <cover-page jcr:primaryType="kes:ComponentVariation"
+               jcr:title="Full-window cover"
+               jcr:description="At least as tall as the window, with dark edges and shadowed text."
+               inline="true"/>
+    <serif-headings jcr:primaryType="kes:ComponentVariation"
+                   jcr:title="Serif headings"
+                   jcr:description="Headings inside use Playfair Display."
+                   inline="true"/>
+    <marketing jcr:primaryType="kes:ComponentVariation"
+              jcr:title="Centered columns"
+              jcr:description="Centers the text in grid columns and adds space under each."
+              inline="true"/>
+    <blog-post jcr:primaryType="kes:ComponentVariation"
+              jcr:title="Blog post"
+              jcr:description="4rem of space below."
+              inline="true"/>
+    <blog-pagination jcr:primaryType="kes:ComponentVariation"
+                    jcr:title="Older and newer buttons"
+                    jcr:description="4rem of space below."
+                    inline="true"/>
+</jcr:root>
