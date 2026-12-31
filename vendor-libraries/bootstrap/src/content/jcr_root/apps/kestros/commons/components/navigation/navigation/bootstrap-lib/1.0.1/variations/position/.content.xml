@@ -7,6 +7,6 @@
           mutuallyExclusive="{Boolean}true">
     <float-md-end jcr:primaryType="kes:ComponentVariation"
                  jcr:title="Float right from tablet"
-                 jcr:description="Floats to the right from 768px wide."
+                 jcr:description="Floats to the right from 768px wide, with content beside it."
                  inline="true"/>
 </jcr:root>

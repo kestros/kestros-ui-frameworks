@@ -13,8 +13,4 @@
          jcr:title="Tight lines"
          jcr:description="Line height of 1."
          inline="true"/>
-    <border-bottom jcr:primaryType="kes:ComponentVariation"
-                  jcr:title="Line below"
-                  jcr:description="A thin line under the heading."
-                  inline="true"/>
 </jcr:root>

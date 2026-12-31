@@ -6,15 +6,15 @@
           jcr:description=""
           mutuallyExclusive="{Boolean}true">
     <gx-0 jcr:primaryType="kes:ComponentVariation"
-          jcr:title="No gaps between columns"
+          jcr:title="No gaps"
           jcr:description="Columns touch side by side; rows keep their spacing."
           inline="true"/>
     <gx-3 jcr:primaryType="kes:ComponentVariation"
-          jcr:title="Medium gaps between columns"
+          jcr:title="Medium"
           jcr:description="1rem between columns only; rows keep their spacing."
           inline="true"/>
     <gx-5 jcr:primaryType="kes:ComponentVariation"
-          jcr:title="Extra large gaps between columns"
+          jcr:title="Extra large"
           jcr:description="3rem between columns only; rows keep their spacing."
           inline="true"/>
 </jcr:root>

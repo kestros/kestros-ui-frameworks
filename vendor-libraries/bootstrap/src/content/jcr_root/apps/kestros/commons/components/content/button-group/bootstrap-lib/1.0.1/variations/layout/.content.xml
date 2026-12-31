@@ -4,7 +4,7 @@
           jcr:primaryType="kes:ComponentVariationGroup"
           jcr:title="Layout"
           jcr:description=""
-          mutuallyExclusive="{Boolean}false">
+          mutuallyExclusive="{Boolean}true">
     <btn-group-vertical jcr:primaryType="kes:ComponentVariation"
                         jcr:title="Stacked"
                         jcr:description="Stacks the buttons on top of each other."
