@@ -5,12 +5,12 @@
           jcr:title="Text color"
           jcr:description=""
           mutuallyExclusive="{Boolean}true">
-    <nav-masthead jcr:primaryType="kes:ComponentVariation"
-                 jcr:title="Faded white"
-                 jcr:description="Bold, current page underlined in white. For dark backgrounds."
-                 inline="true"/>
     <nav-plain-links jcr:primaryType="kes:ComponentVariation"
                     jcr:title="Dark"
                     jcr:description="Black instead of the link color. White in dark mode."
                     inline="true"/>
+    <nav-masthead jcr:primaryType="kes:ComponentVariation"
+                 jcr:title="Faded white"
+                 jcr:description="Bold, current page underlined in white. For dark backgrounds."
+                 inline="true"/>
 </jcr:root>

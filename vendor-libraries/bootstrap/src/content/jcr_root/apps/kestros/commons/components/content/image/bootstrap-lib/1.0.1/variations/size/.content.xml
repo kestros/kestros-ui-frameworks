@@ -4,7 +4,7 @@
           jcr:primaryType="kes:ComponentVariationGroup"
           jcr:title="Size"
           jcr:description=""
-          mutuallyExclusive="{Boolean}false">
+          mutuallyExclusive="{Boolean}true">
     <img-140 jcr:primaryType="kes:ComponentVariation"
             jcr:title="140px square"
             jcr:description="Pair with Circle for a round picture."

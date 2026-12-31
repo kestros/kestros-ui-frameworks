@@ -4,7 +4,7 @@
           jcr:primaryType="kes:ComponentVariationGroup"
           jcr:title="Maximum width"
           jcr:description=""
-          mutuallyExclusive="{Boolean}false">
+          mutuallyExclusive="{Boolean}true">
     <container-narrow jcr:primaryType="kes:ComponentVariation"
                      jcr:title="960px"
                      jcr:description="The menu is never wider than 960px."

@@ -9,12 +9,12 @@
                jcr:title="Full-window cover"
                jcr:description="At least as tall as the window, with dark edges and shadowed text."
                inline="true"/>
-    <serif-headings jcr:primaryType="kes:ComponentVariation"
-                   jcr:title="Serif headings"
-                   jcr:description="Headings inside use Playfair Display."
-                   inline="true"/>
     <marketing jcr:primaryType="kes:ComponentVariation"
               jcr:title="Centered columns"
               jcr:description="Centers the text in grid columns and adds space under each."
               inline="true"/>
+    <serif-headings jcr:primaryType="kes:ComponentVariation"
+                   jcr:title="Serif headings"
+                   jcr:description="Headings inside use Playfair Display."
+                   inline="true"/>
 </jcr:root>
