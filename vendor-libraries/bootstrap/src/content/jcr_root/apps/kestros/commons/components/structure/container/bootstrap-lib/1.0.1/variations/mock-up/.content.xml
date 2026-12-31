@@ -7,14 +7,14 @@
           mutuallyExclusive="{Boolean}true">
     <product-device jcr:primaryType="kes:ComponentVariation"
                    jcr:title="Dark phone"
-                   jcr:description="Tilted, at the lower right. The box around it needs Anchor for placed items."
+                   jcr:description="At the lower right of a box that has Anchor for placed items."
                    inline="true"/>
     <product-device-2 jcr:primaryType="kes:ComponentVariation"
                      jcr:title="Light phone"
-                     jcr:description="Tilted, at the upper left. The box around it needs Anchor for placed items."
+                     jcr:description="At the upper left of a box that has Anchor for placed items."
                      inline="true"/>
     <product-screen jcr:primaryType="kes:ComponentVariation"
                    jcr:title="Screen"
-                   jcr:description="300px tall with rounded top corners. Pair with a background color and Centered."
+                   jcr:description="300px tall. Pair with a background color and Centered."
                    inline="true"/>
 </jcr:root>
