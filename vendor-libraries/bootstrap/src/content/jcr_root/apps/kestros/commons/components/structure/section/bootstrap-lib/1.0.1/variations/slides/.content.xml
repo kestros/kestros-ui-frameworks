@@ -7,7 +7,7 @@
           mutuallyExclusive="{Boolean}true">
     <carousel-slide jcr:primaryType="kes:ComponentVariation"
                    jcr:title="Slide"
-                   jcr:description="32rem tall and gray."
+                   jcr:description="32rem tall and gray, with 4rem of space below."
                    inline="true"/>
     <carousel-caption jcr:primaryType="kes:ComponentVariation"
                      jcr:title="Caption"

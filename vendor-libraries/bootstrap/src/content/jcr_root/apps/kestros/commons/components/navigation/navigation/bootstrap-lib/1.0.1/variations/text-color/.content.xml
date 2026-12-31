@@ -11,6 +11,6 @@
                  inline="true"/>
     <nav-plain-links jcr:primaryType="kes:ComponentVariation"
                     jcr:title="Dark"
-                    jcr:description="The body text color instead of the link color."
+                    jcr:description="Black instead of the link color. White in dark mode."
                     inline="true"/>
 </jcr:root>
