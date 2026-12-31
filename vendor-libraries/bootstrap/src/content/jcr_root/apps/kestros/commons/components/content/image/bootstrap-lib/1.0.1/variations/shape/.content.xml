@@ -6,8 +6,8 @@
           jcr:description=""
           mutuallyExclusive="{Boolean}true">
     <rounded jcr:primaryType="kes:ComponentVariation"
-             jcr:title="Rounded corners"
-             jcr:description="Softens the corners of the image."
+             jcr:title="Rounded"
+             jcr:description="Softens the corners slightly."
              inline="true"/>
     <rounded-circle jcr:primaryType="kes:ComponentVariation"
                     jcr:title="Circle"
