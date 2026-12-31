@@ -14,7 +14,7 @@
                    jcr:description="Never wider than 700px. Pair with Centered."
                    inline="true"/>
     <cover-container jcr:primaryType="kes:ComponentVariation"
-                    jcr:title="42em"
-                    jcr:description="Never wider than 42em, about 670px."
+                    jcr:title="672px"
+                    jcr:description="Never wider than 672px."
                     inline="true"/>
 </jcr:root>
