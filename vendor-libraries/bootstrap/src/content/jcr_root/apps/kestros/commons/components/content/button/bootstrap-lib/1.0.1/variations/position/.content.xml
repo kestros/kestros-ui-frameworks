@@ -5,12 +5,12 @@
           jcr:title="Position"
           jcr:description=""
           mutuallyExclusive="{Boolean}true">
-    <float-end jcr:primaryType="kes:ComponentVariation"
-              jcr:title="Float right"
-              jcr:description="Floats to the right of its box."
-              inline="true"/>
     <float-start jcr:primaryType="kes:ComponentVariation"
                 jcr:title="Float left"
                 jcr:description="Floats to the left of its box."
                 inline="true"/>
+    <float-end jcr:primaryType="kes:ComponentVariation"
+              jcr:title="Float right"
+              jcr:description="Floats to the right of its box."
+              inline="true"/>
 </jcr:root>
