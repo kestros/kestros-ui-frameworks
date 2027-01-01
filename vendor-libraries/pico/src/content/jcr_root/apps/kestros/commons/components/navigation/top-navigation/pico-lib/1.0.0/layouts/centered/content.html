@@ -1,9 +1,12 @@
 <sly data-sly-use.topNav="${'io.kestros.cms.components.basic.core.navigation.topnav.TopNavigationDataSourceComponent'}"/>
+<!--/* A picture with a link of its own stands beside the brand link: a link cannot stand inside a link. */-->
+<sly data-sly-test.linkedPicture="${topNav.imageElement.imagePath && topNav.imageElement.href}"/>
 <nav class="kes-nav-centered ${topNav.inlineVariations}">
     <ul>
         <li>
-            <a href="#">
-                <sly data-sly-test="${topNav.image}" data-sly-resource="${topNav.image}"/>
+            <sly data-sly-test="${linkedPicture}" data-sly-resource="${topNav.image}"/>
+            <a data-sly-test="${!linkedPicture || topNav.brandName}" href="#">
+                <sly data-sly-test="${topNav.image && !linkedPicture}" data-sly-resource="${topNav.image}"/>
                 <strong>${topNav.brandName}</strong>
             </a>
         </li>
