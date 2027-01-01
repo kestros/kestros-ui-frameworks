@@ -2,12 +2,12 @@
 
 <sly data-sly-test="${!image.caption}">
     <sly data-sly-test="${!image.href}">
-        <img class="nova-image ${image.inlineVariations}" src="${image.imagePath @ context='uri'}" alt="${image.altText}"
+        <img class="nova-image ${image.inlineVariations}" src="${image.imagePath @ context='uri'}" alt="${image.altText}" title="${image.imageTitle}"
              loading="lazy"/>
     </sly>
     <sly data-sly-test="${image.href}">
-        <a href="${image.href @ context='uri'}" target="${image.targetAsString}">
-            <img class="nova-image ${image.inlineVariations}" src="${image.imagePath @ context='uri'}" alt="${image.altText}"
+        <a href="${image.href @ context='uri'}" aria-label="${image.altText == '' ? image.ariaLabel : ''}" title="${image.anchorTitle}" target="${image.targetAsString}">
+            <img class="nova-image ${image.inlineVariations}" src="${image.imagePath @ context='uri'}" alt="${image.altText}" title="${image.imageTitle}"
                  loading="lazy"/>
         </a>
     </sly>
@@ -16,11 +16,11 @@
 <sly data-sly-test="${image.caption}">
     <figure class="nova-image ${image.inlineVariations}">
         <sly data-sly-test="${!image.href}">
-            <img src="${image.imagePath @ context='uri'}" alt="${image.altText}" loading="lazy"/>
+            <img src="${image.imagePath @ context='uri'}" alt="${image.altText}" title="${image.imageTitle}" loading="lazy"/>
         </sly>
         <sly data-sly-test="${image.href}">
-            <a href="${image.href @ context='uri'}" target="${image.targetAsString}">
-                <img src="${image.imagePath @ context='uri'}" alt="${image.altText}" loading="lazy"/>
+            <a href="${image.href @ context='uri'}" aria-label="${image.altText == '' ? image.ariaLabel : ''}" title="${image.anchorTitle}" target="${image.targetAsString}">
+                <img src="${image.imagePath @ context='uri'}" alt="${image.altText}" title="${image.imageTitle}" loading="lazy"/>
             </a>
         </sly>
         <figcaption>${image.caption}</figcaption>
