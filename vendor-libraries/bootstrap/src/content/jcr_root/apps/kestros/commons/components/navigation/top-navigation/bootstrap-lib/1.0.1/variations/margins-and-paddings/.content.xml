@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Margins and Paddings"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}false">
+    <py-3 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Padding above and below, medium"
+         jcr:description="Adds 1rem inside, above and below the content."
+         inline="true"/>
+    <pb-3 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Padding below, medium"
+         jcr:description="1rem under the contents."
+         inline="true"/>
+    <mb-4 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Margin below, large"
+         jcr:description="Adds 1.5rem below."
+         inline="true"/>
+</jcr:root>

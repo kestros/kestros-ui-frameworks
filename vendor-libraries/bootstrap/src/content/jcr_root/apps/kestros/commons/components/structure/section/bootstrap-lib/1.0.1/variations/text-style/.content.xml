@@ -5,10 +5,6 @@
           jcr:title="Text style"
           jcr:description=""
           mutuallyExclusive="{Boolean}false">
-    <lead jcr:primaryType="kes:ComponentVariation"
-         jcr:title="Lead text"
-         jcr:description="Larger, lighter text for an introduction."
-         inline="true"/>
     <lh-1 jcr:primaryType="kes:ComponentVariation"
          jcr:title="Tight lines"
          jcr:description="Line height of 1."

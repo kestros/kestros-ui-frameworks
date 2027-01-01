@@ -5,16 +5,16 @@
           jcr:title="Position"
           jcr:description=""
           mutuallyExclusive="{Boolean}true">
+    <sticky-top jcr:primaryType="kes:ComponentVariation"
+                jcr:title="Sticks at top when scrolled"
+                jcr:description="Scrolls with the page, then sticks to the top."
+                inline="true"/>
     <fixed-top jcr:primaryType="kes:ComponentVariation"
-               jcr:title="Fixed to the top"
+               jcr:title="Pinned to top"
                jcr:description="Stays at the top of the window while the page scrolls."
                inline="true"/>
     <fixed-bottom jcr:primaryType="kes:ComponentVariation"
-                  jcr:title="Fixed to the bottom"
+                  jcr:title="Pinned to bottom"
                   jcr:description="Stays at the bottom of the window while the page scrolls."
                   inline="true"/>
-    <sticky-top jcr:primaryType="kes:ComponentVariation"
-                jcr:title="Sticks on scroll"
-                jcr:description="Scrolls with the page, then sticks to the top."
-                inline="true"/>
 </jcr:root>

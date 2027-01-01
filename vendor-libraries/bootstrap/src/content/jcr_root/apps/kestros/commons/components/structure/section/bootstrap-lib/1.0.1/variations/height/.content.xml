@@ -6,7 +6,7 @@
           jcr:description=""
           mutuallyExclusive="{Boolean}true">
     <h-100 jcr:primaryType="kes:ComponentVariation"
-           jcr:title="Full height"
+           jcr:title="Full"
            jcr:description="Fills the height of what it sits in."
            inline="true"/>
     <min-vh-100 jcr:primaryType="kes:ComponentVariation"

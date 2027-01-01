@@ -5,16 +5,16 @@
           jcr:title="Background color"
           jcr:description=""
           mutuallyExclusive="{Boolean}true">
-    <bg-dark jcr:primaryType="kes:ComponentVariation"
-             jcr:title="Dark background"
-             jcr:description="Near-black bar."
-             inline="true"/>
     <bg-primary jcr:primaryType="kes:ComponentVariation"
-                jcr:title="Brand-color background"
+                jcr:title="Primary"
                 jcr:description="Bar in your theme's main brand color."
                 inline="true"/>
+    <bg-dark jcr:primaryType="kes:ComponentVariation"
+             jcr:title="Dark"
+             jcr:description="Near-black bar."
+             inline="true"/>
     <bg-body-tertiary jcr:primaryType="kes:ComponentVariation"
-                      jcr:title="Light background"
+                      jcr:title="Faint"
                       jcr:description="A very lightly shaded bar."
                       inline="true"/>
 </jcr:root>
