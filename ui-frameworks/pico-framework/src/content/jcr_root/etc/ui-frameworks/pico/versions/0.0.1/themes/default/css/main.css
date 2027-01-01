@@ -23,6 +23,13 @@
   margin-top: var(--pico-spacing);
   margin-bottom: 0;
 }
+.kes-card > figure {
+  margin-bottom: var(--pico-spacing);
+}
+.kes-card > figure .kes-card-img,
+.kes-card-img-bottom > figure {
+  margin-bottom: 0;
+}
 .kes-card-horizontal {
   display: grid;
   grid-template-columns: 1fr 2fr;
@@ -50,7 +57,8 @@
   color: #fff;
   background: rgba(0, 0, 0, 0.4);
 }
-.kes-card-img-overlay .kes-card-overlay h3 {
+.kes-card-img-overlay .kes-card-overlay h3,
+.kes-card-img-overlay .kes-card-overlay p {
   color: inherit;
 }
 

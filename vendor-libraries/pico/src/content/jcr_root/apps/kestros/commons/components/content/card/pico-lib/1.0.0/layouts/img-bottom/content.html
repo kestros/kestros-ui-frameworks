@@ -3,5 +3,8 @@
     <h3 data-sly-test="${card.titleElement}">${card.titleElement.headingText}</h3>
     <p data-sly-test="${card.description}">${card.description}</p>
     <sly data-sly-test="${card.buttonGroup}" data-sly-resource="${card.buttonGroup}"/>
-    <img data-sly-test="${card.imageElement}" src="${card.imageElement.imagePath}" class="kes-card-img" alt="${card.imageElement.altText}"/>
+    <figure data-sly-test="${card.imageElement}" data-sly-unwrap="${!card.imageElement.caption}">
+        <img src="${card.imageElement.imagePath}" class="kes-card-img" alt="${card.imageElement.altText}" title="${card.imageElement.imageTitle}"/>
+        <figcaption data-sly-test="${card.imageElement.caption}">${card.imageElement.caption}</figcaption>
+    </figure>
 </article>

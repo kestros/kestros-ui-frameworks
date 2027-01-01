@@ -1,5 +1,16 @@
 <sly data-sly-use.image="${'io.kestros.cms.components.basic.core.content.image.ImageDataSourceComponent'}"/>
-<figure class="${image.inlineVariations}">
-    <img src="${image.imagePath}" alt="${image.altText}"/>
-    <figcaption class="text-sm text-gray-500 mt-1">${image.caption}</figcaption>
-</figure>
+<sly data-sly-test="${image.imagePath}">
+    <figure class="${image.inlineVariations}">
+        <a data-sly-unwrap="${!image.href}"
+           href="${image.href}"
+           target="${image.targetAsString}"
+           aria-label="${image.altText == '' ? image.ariaLabel : ''}"
+           title="${image.anchorTitle}">
+            <img
+                 src="${image.imagePath}"
+                 alt="${image.altText}"
+                 title="${image.imageTitle}"/>
+        </a>
+        <figcaption data-sly-test="${image.caption}" class="text-sm text-gray-500 mt-1">${image.caption}</figcaption>
+    </figure>
+</sly>

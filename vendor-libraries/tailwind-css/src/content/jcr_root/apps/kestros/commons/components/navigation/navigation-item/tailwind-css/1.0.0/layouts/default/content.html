@@ -1,2 +1,12 @@
 <sly data-sly-use.navItem="${'io.kestros.cms.components.basic.core.navigation.nav.NavigationItemDataSourceComponent'}"/>
-<a class="${navItem.inlineVariations}" href="${navItem.href}">${navItem.text}</a>
+<div data-sly-unwrap="${!navItem.navigationItemLinks}">
+    <a class="${navItem.inlineVariations}"
+       href="${navItem.href}"
+       target="${navItem.targetAsString}"
+       aria-label="${navItem.ariaLabel}">${navItem.text}</a>
+    <ul data-sly-test="${navItem.navigationItemLinks}" class="px-4 space-y-1">
+        <li data-sly-repeat.subItem="${navItem.navigationItemLinks}">
+            <sly data-sly-resource="${subItem}"/>
+        </li>
+    </ul>
+</div>

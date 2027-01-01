@@ -1,2 +1,5 @@
 <sly data-sly-use.link="${'io.kestros.cms.components.basic.core.content.link.LinkDataSourceComponent'}"/>
-<a class="${link.inlineVariations}" href="${link.href}">${link.text}</a>
+<a class="${link.inlineVariations}" href="${link.href}"
+   target="${link.targetAsString}"
+   aria-label="${link.ariaLabel}"
+   title="${link.title}">${link.text}</a>
