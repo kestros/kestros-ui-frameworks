@@ -2,7 +2,10 @@
 
 <div class="nova-card ${card.inlineVariations}">
     <sly data-sly-test="${card.imageElement.imagePath}">
-        <img class="nova-card-img" src="${card.imageElement.imagePath}" alt="${card.imageElement.altText}"/>
+        <figure data-sly-unwrap="${!card.imageElement.caption}">
+            <img class="nova-card-img" src="${card.imageElement.imagePath}" alt="${card.imageElement.altText}" title="${card.imageElement.imageTitle}"/>
+            <figcaption data-sly-test="${card.imageElement.caption}">${card.imageElement.caption}</figcaption>
+        </figure>
     </sly>
     <div class="nova-card-body">
         <sly data-sly-test="${card.titleElement.headingText}">

@@ -2,11 +2,11 @@
 
 <sly data-sly-test="${!image.caption}">
     <sly data-sly-test="${!image.href}">
-        <img class="${image.inlineVariations}" src="${image.imagePath}" alt="${image.altText}"/>
+        <img class="${image.inlineVariations}" src="${image.imagePath}" alt="${image.altText}" title="${image.imageTitle}"/>
     </sly>
     <sly data-sly-test="${image.href}">
-        <a href="${image.href}" aria-label="${image.ariaLabel}" title="${image.imageTitle}" target="${image.targetAsString}">
-            <img class="${image.inlineVariations}" src="${image.imagePath}" alt="${image.altText}"/>
+        <a href="${image.href}" aria-label="${image.ariaLabel}" title="${image.anchorTitle}" target="${image.targetAsString}">
+            <img class="${image.inlineVariations}" src="${image.imagePath}" alt="${image.altText}" title="${image.imageTitle}"/>
         </a>
     </sly>
 </sly>
@@ -14,11 +14,11 @@
 <sly data-sly-test="${image.caption}">
     <figure>
         <sly data-sly-test="${!image.href}">
-            <img class="${image.inlineVariations}" src="${image.imagePath}" alt="${image.altText}"/>
+            <img class="${image.inlineVariations}" src="${image.imagePath}" alt="${image.altText}" title="${image.imageTitle}"/>
         </sly>
         <sly data-sly-test="${image.href}">
-            <a href="${image.href}" aria-label="${image.ariaLabel}" title="${image.imageTitle}" target="${image.targetAsString}">
-                <img class="${image.inlineVariations}" src="${image.imagePath}" alt="${image.altText}"/>
+            <a href="${image.href}" aria-label="${image.ariaLabel}" title="${image.anchorTitle}" target="${image.targetAsString}">
+                <img class="${image.inlineVariations}" src="${image.imagePath}" alt="${image.altText}" title="${image.imageTitle}"/>
             </a>
         </sly>
         <figcaption>${image.caption}</figcaption>
