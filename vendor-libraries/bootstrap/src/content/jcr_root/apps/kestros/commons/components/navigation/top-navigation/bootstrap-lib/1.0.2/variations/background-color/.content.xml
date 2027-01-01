@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Background color"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}true">
+    <bg-primary jcr:primaryType="kes:ComponentVariation"
+                jcr:title="Primary"
+                jcr:description="Bar in your theme's main brand color."
+                inline="true"/>
+    <bg-dark jcr:primaryType="kes:ComponentVariation"
+             jcr:title="Dark"
+             jcr:description="Near-black bar."
+             inline="true"/>
+    <bg-body-tertiary jcr:primaryType="kes:ComponentVariation"
+                      jcr:title="Faint"
+                      jcr:description="A very lightly shaded bar."
+                      inline="true"/>
+</jcr:root>
