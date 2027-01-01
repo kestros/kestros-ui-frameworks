@@ -1,4 +1,5 @@
 <sly data-sly-use.video="${'io.kestros.cms.components.basic.core.content.video.VideoDataSourceComponent'}"/>
 <video class="${video.inlineVariations}" controls>
     <source src="${video.videoSource}"/>
+    ${video.fallbackText}
 </video>

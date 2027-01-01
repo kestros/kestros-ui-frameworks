@@ -1,4 +1,9 @@
 <sly data-sly-use.topNavItem="${'io.kestros.cms.components.basic.core.navigation.topnav.TopNavigationItemDataSourceComponent'}"/>
 <li class="${topNavItem.inlineVariations}">
-    <a href="${topNavItem.href}" data-sly-attribute.aria-current="${topNavItem.active ? 'page' : ''}">${topNavItem.text}</a>
+    <a href="${topNavItem.href}" target="${topNavItem.targetAsString}" aria-label="${topNavItem.ariaLabel}" data-sly-attribute.aria-current="${topNavItem.active ? 'page' : ''}">${topNavItem.text}</a>
+    <ul data-sly-test="${topNavItem.navigationItemLinks}">
+        <sly data-sly-list.subItem="${topNavItem.navigationItemLinks}">
+            <sly data-sly-resource="${subItem}"/>
+        </sly>
+    </ul>
 </li>
