@@ -6,7 +6,7 @@
           jcr:description=""
           mutuallyExclusive="{Boolean}true">
     <table-bordered jcr:primaryType="kes:ComponentVariation"
-                    jcr:title="Borders on every cell"
+                    jcr:title="Every cell"
                     jcr:description="Draws lines around every cell."
                     inline="true"/>
     <table-borderless jcr:primaryType="kes:ComponentVariation"

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Font size"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}true">
+    <is-size-7 jcr:primaryType="kes:ComponentVariation"
+               jcr:title="Smallest"
+               jcr:description="0.75rem, for fine print."
+               inline="true"/>
+    <is-size-6 jcr:primaryType="kes:ComponentVariation"
+               jcr:title="Normal"
+               jcr:description="1rem, normal text size."
+               inline="true"/>
+    <is-size-5 jcr:primaryType="kes:ComponentVariation"
+               jcr:title="Slightly larger"
+               jcr:description="A little larger than normal text (1.25rem)."
+               inline="true"/>
+    <is-size-4 jcr:primaryType="kes:ComponentVariation"
+               jcr:title="Medium"
+               jcr:description="Larger than normal text (1.5rem)."
+               inline="true"/>
+    <is-size-3 jcr:primaryType="kes:ComponentVariation"
+               jcr:title="Large"
+               jcr:description="Large text, about heading size (2rem)."
+               inline="true"/>
+    <is-size-2 jcr:primaryType="kes:ComponentVariation"
+               jcr:title="Extra large"
+               jcr:description="Very large text (2.5rem)."
+               inline="true"/>
+    <is-size-1 jcr:primaryType="kes:ComponentVariation"
+               jcr:title="Largest"
+               jcr:description="The biggest text size (3rem)."
+               inline="true"/>
+</jcr:root>

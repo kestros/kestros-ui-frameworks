@@ -6,7 +6,7 @@
           jcr:description=""
           mutuallyExclusive="{Boolean}true">
     <h-100 jcr:primaryType="kes:ComponentVariation"
-           jcr:title="Full height"
+           jcr:title="Full"
            jcr:description="Stretches the card to the height of its row."
            inline="true"/>
 </jcr:root>

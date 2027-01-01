@@ -5,13 +5,13 @@
           jcr:title="Letter case"
           jcr:description=""
           mutuallyExclusive="{Boolean}true">
-    <text-lowercase jcr:primaryType="kes:ComponentVariation"
-                    jcr:title="All lowercase"
-                    jcr:description="Shows every letter in lowercase."
-                    inline="true"/>
     <text-uppercase jcr:primaryType="kes:ComponentVariation"
                     jcr:title="All capitals"
                     jcr:description="Shows every letter as a capital."
+                    inline="true"/>
+    <text-lowercase jcr:primaryType="kes:ComponentVariation"
+                    jcr:title="All lowercase"
+                    jcr:description="Shows every letter in lowercase."
                     inline="true"/>
     <text-capitalize jcr:primaryType="kes:ComponentVariation"
                      jcr:title="Capitalize each word"
