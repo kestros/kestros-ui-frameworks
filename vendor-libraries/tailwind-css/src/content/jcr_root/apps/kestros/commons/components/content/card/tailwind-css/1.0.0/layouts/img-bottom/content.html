@@ -5,6 +5,8 @@
         <p data-sly-test="${card.description}" class="text-sm text-gray-600">${card.description}</p>
         <sly data-sly-test="${card.buttonGroupElement && card.buttonGroup}" data-sly-resource="${card.buttonGroup}"/>
     </div>
-    <img data-sly-test="${card.imageElement}" class="w-full" src="${card.imageElement.imagePath}" alt="${card.imageElement.altText}" title="${card.imageElement.imageTitle}"/>
-    <figcaption data-sly-test="${card.imageElement.caption}" class="text-sm text-gray-500 p-2">${card.imageElement.caption}</figcaption>
+    <figure data-sly-test="${card.imageElement}" data-sly-unwrap="${!card.imageElement.caption}">
+        <img class="w-full" src="${card.imageElement.imagePath}" alt="${card.imageElement.altText}" title="${card.imageElement.imageTitle}"/>
+        <figcaption data-sly-test="${card.imageElement.caption}" class="text-sm text-gray-500 p-2">${card.imageElement.caption}</figcaption>
+    </figure>
 </div>

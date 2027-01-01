@@ -2,7 +2,7 @@
 <article class="kes-card kes-card-img-overlay ${card.inlineVariations}">
     <img data-sly-test="${card.imageElement}" src="${card.imageElement.imagePath}" class="kes-card-img" alt="${card.imageElement.altText}" title="${card.imageElement.imageTitle}"/>
     <div class="kes-card-overlay">
-        <figcaption data-sly-test="${card.imageElement.caption}">${card.imageElement.caption}</figcaption>
+        <p data-sly-test="${card.imageElement.caption}">${card.imageElement.caption}</p>
         <h3 data-sly-test="${card.titleElement}">${card.titleElement.headingText}</h3>
         <p data-sly-test="${card.description}">${card.description}</p>
         <sly data-sly-test="${card.buttonGroup}" data-sly-resource="${card.buttonGroup}"/>
