@@ -1,4 +1,9 @@
+<!--/*
+  ~ Security note: context='unsafe' is required because context='html' removes iframes, and the embed code is one.
+  ~ The value is built by the component, not typed by the author: VideoEmbedYouTubeDataSource accepts only YouTube
+  ~ ids and links and builds the iframe, and EmbedSanitizer then lets only YouTube and Vimeo iframes through.
+  */-->
 <sly data-sly-use.videoEmbed="${'io.kestros.cms.components.basic.core.content.videoembed.VideoEmbedDataSourceComponent'}"/>
 <div class="aspect-video ${videoEmbed.inlineVariations}">
-    ${videoEmbed.videoEmbedCode @ context='html'}
+    ${videoEmbed.videoEmbedCode @ context='unsafe'}
 </div>
