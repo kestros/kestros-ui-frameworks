@@ -17,7 +17,7 @@
   */-->
 <sly data-sly-use.card="${'io.kestros.cms.components.basic.core.content.card.CardDataSourceComponent'}"/>
 
-<a href="${card.primaryButton.href @ context='uri'}"
+<a href="${card.linkHref @ context='uri'}"
    target="${card.primaryButton.targetAsString}"
    aria-label="${card.primaryButton.ariaLabel}"
    title="${card.primaryButton.title}"
@@ -32,5 +32,4 @@
     <div class="uk-card-media-bottom" data-sly-test="${card.image}">
         <sly data-sly-resource="${card.image}"/>
     </div>
-    <!-- TODO: Verify card.primaryButton is available and has required properties (href, target, ariaLabel, title) -->
 </a>

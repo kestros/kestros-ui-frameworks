@@ -11,13 +11,4 @@
     <uk-card-secondary jcr:primaryType="kes:ComponentVariation"
                        jcr:title="Secondary"
                        inline="true"/>
-    <uk-card-hover jcr:primaryType="kes:ComponentVariation"
-                   jcr:title="Hover Effect"
-                   inline="true"/>
-    <uk-card-small jcr:primaryType="kes:ComponentVariation"
-                   jcr:title="Small"
-                   inline="true"/>
-    <uk-card-large jcr:primaryType="kes:ComponentVariation"
-                   jcr:title="Large"
-                   inline="true"/>
 </jcr:root>

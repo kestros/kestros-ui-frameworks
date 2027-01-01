@@ -16,14 +16,13 @@
   ~
   */-->
 <sly data-sly-use.card="${'io.kestros.cms.components.basic.core.content.card.CardDataSourceComponent'}"/>
-<p>${card.image}</p>
-<a href="${card.primaryButton.href @ context='uri'}"
+<a href="${card.linkHref @ context='uri'}"
    target="${card.primaryButton.targetAsString}"
    aria-label="${card.primaryButton.ariaLabel}"
    title="${card.primaryButton.title}"
-   class="uk-card uk-card-primary uk-card-large uk-card-overlay ${card.inlineVariations} uk-display-block"
+   class="uk-card uk-card-primary uk-card-large ${card.inlineVariations} uk-display-block"
    style="background-image: url('${card.imageElement.imagePath @ context='uri'}'); background-size: cover; background-position: center; text-decoration: none; color: inherit; position: relative;"
-   data-sly-test="${card.image && card.buttonGroup}">
+   data-sly-test="${card.image && card.linkHref}">
     <div class="uk-card-body uk-flex uk-flex-column uk-flex-between" style="min-height: 300px; position: relative; z-index: 1;">
         <div>
             <sly data-sly-test="${card.title}" data-sly-resource="${card.title}"/>
@@ -32,11 +31,25 @@
             </p>
         </div>
     </div>
-    <!-- TODO: Verify card.imageElement.imagePath and card.primaryButton are available with required properties (href, target, ariaLabel, title) -->
+</a>
+
+<a href="${card.linkHref @ context='uri'}"
+   target="${card.primaryButton.targetAsString}"
+   aria-label="${card.primaryButton.ariaLabel}"
+   title="${card.primaryButton.title}"
+   class="uk-card uk-card-default ${card.inlineVariations} uk-display-block"
+   style="text-decoration: none; color: inherit;"
+   data-sly-test="${!card.image && card.linkHref}">
+    <div class="uk-card-body">
+        <sly data-sly-test="${card.title}" data-sly-resource="${card.title}"/>
+        <p data-sly-test="${card.description}">
+            ${card.description}
+        </p>
+    </div>
 </a>
 
 <div class="uk-card uk-card-default ${card.inlineVariations}"
-     data-sly-test="${!card.image || !card.buttonGroup}">
+     data-sly-test="${!card.linkHref}">
     <div class="uk-card-body">
         <sly data-sly-test="${card.title}" data-sly-resource="${card.title}"/>
         <p data-sly-test="${card.description}">

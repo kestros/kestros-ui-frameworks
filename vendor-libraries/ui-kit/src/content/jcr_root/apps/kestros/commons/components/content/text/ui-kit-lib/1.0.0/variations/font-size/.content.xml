@@ -14,4 +14,10 @@
     <uk-text-large jcr:primaryType="kes:ComponentVariation"
                    jcr:title="Text Large"
                    inline="true"/>
+    <uk-text-lead jcr:primaryType="kes:ComponentVariation"
+                  jcr:title="Text Lead"
+                  inline="true"/>
+    <uk-text-meta jcr:primaryType="kes:ComponentVariation"
+                  jcr:title="Text Meta"
+                  inline="true"/>
 </jcr:root>

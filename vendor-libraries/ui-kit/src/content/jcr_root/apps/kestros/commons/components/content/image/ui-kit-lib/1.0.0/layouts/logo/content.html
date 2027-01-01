@@ -17,4 +17,4 @@
   */-->
 <sly data-sly-use.image="${'io.kestros.cms.components.basic.core.content.image.ImageDataSourceComponent'}"/>
 
-<img class="${image.inlineVariations}" src="${image.imagePath}" alt="${image.altText}" style="height:70px;"/>
+<img data-sly-test="${image.imagePath}" class="${image.inlineVariations}" src="${image.imagePath}" alt="${image.altText}" style="height:70px;"/>

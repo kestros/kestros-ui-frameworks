@@ -15,7 +15,9 @@
   ~     along with this program.  If not, see <https://www.gnu.org/licenses/>.
   ~
   */-->
-<sly data-sly-use.pageTitle="${'io.kestros.cms.components.basic.core.content.heading.HeadingDataSourceComponent'}"
-     data-sly-use.context="${'io.kestros.cms.sitebuilding.api.models.ComponentRequestContext'}"/>
+<sly data-sly-use.crumb="${'io.kestros.cms.components.basic.core.navigation.breadcrumbs.BreadCrumbDataSourceComponent'}"/>
 
-<h1 data-sly-element="${pageTitle.headingType}" class="uk-heading-line uk-text-right ${pageTitle.inlineVariations}"><span>${context.currentPage.title}</span></h1>
+<li class="${crumb.inlineVariations}">
+    <span data-sly-test="${crumb.lastItem}" aria-current="page">${crumb.text}</span>
+    <a data-sly-test="${crumb.text && !crumb.lastItem}" href="${crumb.href}" aria-label="${crumb.ariaLabel}">${crumb.text}</a>
+</li>
