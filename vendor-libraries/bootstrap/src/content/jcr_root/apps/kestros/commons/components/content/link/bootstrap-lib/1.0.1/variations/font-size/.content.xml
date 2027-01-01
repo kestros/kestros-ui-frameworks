@@ -9,4 +9,8 @@
          jcr:title="Medium-large"
          jcr:description="About 1.5rem."
          inline="true"/>
+    <blog-header-logo jcr:primaryType="kes:ComponentVariation"
+                     jcr:title="Extra large serif"
+                     jcr:description="2.25rem Playfair Display."
+                     inline="true"/>
 </jcr:root>

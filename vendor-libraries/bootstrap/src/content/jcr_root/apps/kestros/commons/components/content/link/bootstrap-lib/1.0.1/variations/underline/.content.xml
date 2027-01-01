@@ -9,4 +9,8 @@
                           jcr:title="No underline"
                           jcr:description="Shows the link without an underline."
                           inline="true"/>
+    <icon-link jcr:primaryType="kes:ComponentVariation"
+              jcr:title="Soft"
+              jcr:description="A lighter underline, set a little lower."
+              inline="true"/>
 </jcr:root>

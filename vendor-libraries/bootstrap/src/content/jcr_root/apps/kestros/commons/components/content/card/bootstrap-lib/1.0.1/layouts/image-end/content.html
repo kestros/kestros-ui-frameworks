@@ -1,20 +1,13 @@
 <sly data-sly-use.card="${'io.kestros.cms.components.basic.core.content.card.CardDataSourceComponent'}"/>
-<!--/* The title comes from the card model, first, as in the other layouts. A card that stores a title
-       item (titleElement) among its other items prints it in that place instead, so a category line
-       can come before it. */-->
-<sly data-sly-test.storedTitle="${properties['titleElement/headingText']}"/>
 <div class="card flex-md-row overflow-hidden ${card.inlineVariations}">
     <div class="col p-4 d-flex flex-column position-static">
-        <h3 data-sly-test="${!storedTitle && card.titleElement}" data-sly-element="${card.titleElement.headingType}" class="card-title mb-0 h3">${card.titleElement.headingText}</h3>
-        <sly data-sly-list.child="${resource.listChildren}">
-            <h3 data-sly-test="${storedTitle && child.name == 'titleElement' && card.titleElement}" data-sly-element="${card.titleElement.headingType}" class="card-title mb-0 h3">${card.titleElement.headingText}</h3>
-            <sly data-sly-test="${child.name != 'titleElement' && child.name != 'imageElement' && child.name != 'buttonGroupElement'}"
-                 data-sly-resource="${child.name}"/>
-        </sly>
+        <h3 data-sly-test="${card.titleElement}" data-sly-element="${card.titleElement.headingType}" class="card-title mb-0 h3">${card.titleElement.headingText}</h3>
         <p data-sly-test="${card.description}" class="card-text mb-auto">${card.description}</p>
-        <sly data-sly-test="${card.buttonGroup}" data-sly-resource="${card.buttonGroup}"/>
+        <div data-sly-test="${card.buttonGroup}">
+            <sly data-sly-resource="${card.buttonGroup}"/>
+        </div>
     </div>
     <div data-sly-test="${card.imageElement}" class="col-auto d-none d-lg-block">
-        <img src="${card.imageElement.imagePath}" alt="${card.imageElement.altText}" width="200" height="250" style="object-fit: cover;"/>
+        <img src="${card.imageElement.imagePath}" alt="${card.imageElement.altText}" class="object-fit-cover" width="200" height="250"/>
     </div>
 </div>

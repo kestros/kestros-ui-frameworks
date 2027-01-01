@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:kes="http://kestros.io/kes/1.0"
+          jcr:primaryType="kes:ComponentVariationGroup"
+          jcr:title="Maximum width"
+          jcr:description=""
+          mutuallyExclusive="{Boolean}true">
+    <container-narrow jcr:primaryType="kes:ComponentVariation"
+                     jcr:title="960px"
+                     jcr:description="The menu is never wider than 960px."
+                     inline="true"/>
+</jcr:root>

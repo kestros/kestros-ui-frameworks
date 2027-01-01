@@ -21,6 +21,10 @@
             jcr:title="Margin above, fills the space"
             jcr:description="Sits at the bottom of a column of items."
             inline="true"/>
+    <mb-0 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Margin below, none"
+         jcr:description="Removes the space below."
+         inline="true"/>
     <mb-2 jcr:primaryType="kes:ComponentVariation"
          jcr:title="Margin below, small"
          jcr:description="Adds 0.5rem below."
@@ -116,6 +120,14 @@
     <pb-3 jcr:primaryType="kes:ComponentVariation"
          jcr:title="Padding below, medium"
          jcr:description="1rem under the contents."
+         inline="true"/>
+    <pb-4 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Padding below, large"
+         jcr:description="1.5rem below."
+         inline="true"/>
+    <pb-5 jcr:primaryType="kes:ComponentVariation"
+         jcr:title="Padding below, extra large"
+         jcr:description="3rem below."
          inline="true"/>
     <px-0 jcr:primaryType="kes:ComponentVariation"
          jcr:title="Padding left and right, none"
