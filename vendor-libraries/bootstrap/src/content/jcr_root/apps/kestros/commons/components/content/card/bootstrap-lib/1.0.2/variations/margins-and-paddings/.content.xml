@@ -2,15 +2,15 @@
 <jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
           xmlns:kes="http://kestros.io/kes/1.0"
           jcr:primaryType="kes:ComponentVariationGroup"
-          jcr:title="Margin below"
+          jcr:title="Margins and Paddings"
           jcr:description=""
           mutuallyExclusive="{Boolean}true">
     <mb-4 jcr:primaryType="kes:ComponentVariation"
-          jcr:title="Large space below"
-          jcr:description="Adds 1.5rem below the card."
+          jcr:title="Margin below, large"
+          jcr:description="Adds 1.5rem below."
           inline="true"/>
     <mb-auto jcr:primaryType="kes:ComponentVariation"
-            jcr:title="Push the rest down"
+            jcr:title="Margin below, fills the space"
             jcr:description="Takes up spare height, pushing what follows to the bottom."
             inline="true"/>
 </jcr:root>
