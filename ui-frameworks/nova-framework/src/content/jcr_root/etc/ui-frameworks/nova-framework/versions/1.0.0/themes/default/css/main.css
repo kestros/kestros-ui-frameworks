@@ -464,7 +464,7 @@ body > section.nl-v10-section > .nl-section-inner {
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
   display: flex;
   flex-direction: column;
-  height: 100%;
+  flex: 1 0 auto; /* fills its column, and is as tall as its content elsewhere */
 }
 .nl-card.nl-v10-card:hover {
   transform: translateY(-3px);
@@ -589,6 +589,21 @@ body > section.nl-v10-section .nl-section-inner > .component-text:first-child p 
   .nl-grid.nl-v10-grid {
     gap: 3.5rem;
   }
+  /* Column widths for the 3.5rem gap, so that every column stays on one row. */
+  .nl-grid.nl-v10-grid-2col > .nl-col {
+    flex-basis: calc(50% - 1.75rem);
+  }
+  .nl-grid.nl-v10-grid-4col > .nl-col {
+    flex-basis: calc(25% - 2.625rem);
+  }
+  .nl-grid.nl-v10-grid-split-left > .nl-col-narrow,
+  .nl-grid.nl-v10-grid-split-right > .nl-col-narrow {
+    flex-basis: calc(33.333% - 1.75rem);
+  }
+  .nl-grid.nl-v10-grid-split-left > .nl-col-wide,
+  .nl-grid.nl-v10-grid-split-right > .nl-col-wide {
+    flex-basis: calc(66.667% - 1.75rem);
+  }
 }
 
 /* Mobile section padding — the 7rem/9rem default felt too tall on phones.
@@ -621,6 +636,21 @@ body > .component-inherited-content-area:last-of-type {
 }
 .nl-card.nl-v10-card .nl-card-media:has(img[src]) {
   display: block;
+}
+
+/* A picture with a caption: the picture keeps its 4:3 crop and the caption shows under it. */
+.nl-card.nl-v10-card .nl-card-media:has(figcaption) {
+  aspect-ratio: auto;
+}
+.nl-card.nl-v10-card .nl-card-media figure {
+  margin: 0;
+}
+.nl-card.nl-v10-card .nl-card-media figure img {
+  aspect-ratio: 4 / 3;
+  height: auto;
+}
+.nl-card.nl-v10-card .nl-card-media figcaption {
+  padding: 0.75rem 1.75rem 0;
 }
 
 /* Eyebrow text — the small uppercase caption that sits above an <h2>
