@@ -1,6 +1,8 @@
 <sly data-sly-use.card="${'io.kestros.cms.components.basic.core.content.card.CardDataSourceComponent'}"/>
-<article class="nl-card nl-v10-card">
-    <div class="nl-card-media" data-sly-resource="${'image' @ resourceType='kestros/commons/components/content/image'}"></div>
+<article class="nl-card nl-v10-card ${card.inlineVariations}">
+    <div class="nl-card-media" data-sly-test="${card.imageElement && card.image}">
+        <sly data-sly-resource="${card.image}"/>
+    </div>
     <div class="nl-card-body">
         <sly data-sly-test="${card.title}" data-sly-resource="${card.title}"/>
         <p class="nl-card-text" data-sly-test="${card.description}">${card.description}</p>

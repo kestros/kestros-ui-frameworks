@@ -55,6 +55,9 @@
     height: auto;
     display: block;
 }
+.nova-card > figure {
+    margin: 0;
+}
 
 /* Text */
 .nova-text {
